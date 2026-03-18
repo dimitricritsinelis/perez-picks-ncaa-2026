@@ -1,0 +1,1141 @@
+{
+  "meta": {
+    "source": "pdf_pages_13_17",
+    "categories_count": 6,
+    "note": "Team stat rankings. Top 8 and bottom 8 per category typically shown."
+  },
+  "categories": {
+    "tempo": [
+      {
+        "rank": 1,
+        "team_id": "alabama",
+        "team_name_raw": "Alabama",
+        "value": 73.1,
+        "national_rank": 4
+      },
+      {
+        "rank": 2,
+        "team_id": "georgia",
+        "team_name_raw": "Georgia",
+        "value": 72.0,
+        "national_rank": 11
+      },
+      {
+        "rank": 3,
+        "team_id": "south_florida",
+        "team_name_raw": "South Florida",
+        "value": 71.4,
+        "national_rank": 17
+      },
+      {
+        "rank": 4,
+        "team_id": "kennesaw_state",
+        "team_name_raw": "Kennesaw St.",
+        "value": 71.3,
+        "national_rank": 19
+      },
+      {
+        "rank": 5,
+        "team_id": "michigan",
+        "team_name_raw": "Michigan",
+        "value": 71.2,
+        "national_rank": 20
+      },
+      {
+        "rank": 6,
+        "team_id": "texas_am",
+        "team_name_raw": "Texas A&M",
+        "value": 71.0,
+        "national_rank": 21
+      },
+      {
+        "rank": 7,
+        "team_id": "saint_louis",
+        "team_name_raw": "Saint Louis",
+        "value": 71.0,
+        "national_rank": 22
+      },
+      {
+        "rank": 8,
+        "team_id": "arkansas",
+        "team_name_raw": "Arkansas",
+        "value": 71.0,
+        "national_rank": 23
+      },
+      {
+        "rank": 61,
+        "team_id": "ucla",
+        "team_name_raw": "UCLA",
+        "value": 64.7,
+        "national_rank": 317
+      },
+      {
+        "rank": 62,
+        "team_id": "siena",
+        "team_name_raw": "Siena",
+        "value": 64.6,
+        "national_rank": 319
+      },
+      {
+        "rank": 63,
+        "team_id": "uconn",
+        "team_name_raw": "Connecticut",
+        "value": 64.6,
+        "national_rank": 323
+      },
+      {
+        "rank": 64,
+        "team_id": "purdue",
+        "team_name_raw": "Purdue",
+        "value": 64.4,
+        "national_rank": 325
+      },
+      {
+        "rank": 65,
+        "team_id": "clemson",
+        "team_name_raw": "Clemson",
+        "value": 64.3,
+        "national_rank": 330
+      },
+      {
+        "rank": 66,
+        "team_id": "houston",
+        "team_name_raw": "Houston",
+        "value": 63.3,
+        "national_rank": 352
+      },
+      {
+        "rank": 67,
+        "team_id": "iowa",
+        "team_name_raw": "Iowa",
+        "value": 63.0,
+        "national_rank": 358
+      },
+      {
+        "rank": 68,
+        "team_id": "northern_iowa",
+        "team_name_raw": "Northern Iowa",
+        "value": 62.2,
+        "national_rank": 365
+      }
+    ],
+    "ppg": [
+      {
+        "rank": 1,
+        "team_id": "northern_iowa",
+        "team_name_raw": "Northern Iowa",
+        "value": 61.3,
+        "national_rank": 1
+      },
+      {
+        "rank": 2,
+        "team_id": "houston",
+        "team_name_raw": "Houston",
+        "value": 62.9,
+        "national_rank": 2
+      },
+      {
+        "rank": 3,
+        "team_id": "duke",
+        "team_name_raw": "Duke",
+        "value": 63.1,
+        "national_rank": 3
+      },
+      {
+        "rank": 4,
+        "team_id": "saint_marys",
+        "team_name_raw": "St. Mary's (CA)",
+        "value": 64.6,
+        "national_rank": 7
+      },
+      {
+        "rank": 5,
+        "team_id": "uconn",
+        "team_name_raw": "UConn",
+        "value": 65.1,
+        "national_rank": 11
+      },
+      {
+        "rank": 6,
+        "team_id": "iowa_state",
+        "team_name_raw": "Iowa State",
+        "value": 65.1,
+        "national_rank": 12
+      },
+      {
+        "rank": 7,
+        "team_id": "siena",
+        "team_name_raw": "Siena",
+        "value": 65.7,
+        "national_rank": 15
+      },
+      {
+        "rank": 8,
+        "team_id": "gonzaga",
+        "team_name_raw": "Gonzaga",
+        "value": 66.0,
+        "national_rank": 17
+      },
+      {
+        "rank": 61,
+        "team_id": "texas",
+        "team_name_raw": "Texas",
+        "value": 76.8,
+        "national_rank": 259
+      },
+      {
+        "rank": 62,
+        "team_id": null,
+        "team_name_raw": "Southern Methodist",
+        "value": 77.6,
+        "national_rank": 283
+      },
+      {
+        "rank": 63,
+        "team_id": "ucf",
+        "team_name_raw": "UCF",
+        "value": 78.5,
+        "national_rank": 304
+      },
+      {
+        "rank": 64,
+        "team_id": "georgia",
+        "team_name_raw": "Georgia",
+        "value": 79.2,
+        "national_rank": 315
+      },
+      {
+        "rank": 65,
+        "team_id": "texas_am",
+        "team_name_raw": "Texas A&M",
+        "value": 79.6,
+        "national_rank": 322
+      },
+      {
+        "rank": 66,
+        "team_id": "arkansas",
+        "team_name_raw": "Arkansas",
+        "value": 80.1,
+        "national_rank": 332
+      },
+      {
+        "rank": 67,
+        "team_id": "queens",
+        "team_name_raw": "Queens University",
+        "value": 82.9,
+        "national_rank": 352
+      },
+      {
+        "rank": 68,
+        "team_id": "alabama",
+        "team_name_raw": "Alabama",
+        "value": 83.5,
+        "national_rank": 356
+      }
+    ],
+    "adj_off_eff": [
+      {
+        "rank": 1,
+        "team_id": "purdue",
+        "team_name_raw": "Purdue",
+        "value": 133.3,
+        "national_rank": 1
+      },
+      {
+        "rank": 2,
+        "team_id": "illinois",
+        "team_name_raw": "Illinois",
+        "value": 131.9,
+        "national_rank": 2
+      },
+      {
+        "rank": 3,
+        "team_id": "alabama",
+        "team_name_raw": "Alabama",
+        "value": 129.5,
+        "national_rank": 3
+      },
+      {
+        "rank": 4,
+        "team_id": "duke",
+        "team_name_raw": "Duke",
+        "value": 128.1,
+        "national_rank": 4
+      },
+      {
+        "rank": 5,
+        "team_id": "arkansas",
+        "team_name_raw": "Arkansas",
+        "value": 127.9,
+        "national_rank": 5
+      },
+      {
+        "rank": 6,
+        "team_id": "michigan",
+        "team_name_raw": "Michigan",
+        "value": 127.6,
+        "national_rank": 6
+      },
+      {
+        "rank": 7,
+        "team_id": "vanderbilt",
+        "team_name_raw": "Vanderbilt",
+        "value": 127.4,
+        "national_rank": 7
+      },
+      {
+        "rank": 8,
+        "team_id": "wisconsin",
+        "team_name_raw": "Wisconsin",
+        "value": 127.2,
+        "national_rank": 8
+      },
+      {
+        "rank": 61,
+        "team_id": "siena",
+        "team_name_raw": "Siena",
+        "value": 107.3,
+        "national_rank": 197
+      },
+      {
+        "rank": 62,
+        "team_id": "hawaii",
+        "team_name_raw": "Hawaii",
+        "value": 106.9,
+        "national_rank": 206
+      },
+      {
+        "rank": 63,
+        "team_id": "furman",
+        "team_name_raw": "Furman",
+        "value": 106.9,
+        "national_rank": 207
+      },
+      {
+        "rank": 64,
+        "team_id": "penn",
+        "team_name_raw": "Penn",
+        "value": 106.6,
+        "national_rank": 212
+      },
+      {
+        "rank": 65,
+        "team_id": "liu",
+        "team_name_raw": "LIU",
+        "value": 103.6,
+        "national_rank": 269
+      },
+      {
+        "rank": 66,
+        "team_id": "howard",
+        "team_name_raw": "Howard",
+        "value": 103.4,
+        "national_rank": 275
+      },
+      {
+        "rank": 67,
+        "team_id": "lehigh",
+        "team_name_raw": "Lehigh",
+        "value": 102.6,
+        "national_rank": 289
+      },
+      {
+        "rank": 68,
+        "team_id": "prairie_view",
+        "team_name_raw": "Prairie View A&M",
+        "value": 101.4,
+        "national_rank": 303
+      }
+    ],
+    "two_pt_fg_pct": [
+      {
+        "rank": 1,
+        "team_id": "arizona",
+        "team_name_raw": "Arizona",
+        "value": 43.8,
+        "national_rank": 2
+      },
+      {
+        "rank": 2,
+        "team_id": "hofstra",
+        "team_name_raw": "Hofstra",
+        "value": 44.2,
+        "national_rank": 3
+      },
+      {
+        "rank": 3,
+        "team_id": "michigan",
+        "team_name_raw": "Michigan",
+        "value": 44.3,
+        "national_rank": 4
+      },
+      {
+        "rank": 4,
+        "team_id": "saint_louis",
+        "team_name_raw": "Saint Louis",
+        "value": 44.6,
+        "national_rank": 5
+      },
+      {
+        "rank": 5,
+        "team_id": "kansas",
+        "team_name_raw": "Kansas",
+        "value": 44.7,
+        "national_rank": 7
+      },
+      {
+        "rank": 6,
+        "team_id": "virginia",
+        "team_name_raw": "Virginia",
+        "value": 44.7,
+        "national_rank": 6
+      },
+      {
+        "rank": 7,
+        "team_id": "florida",
+        "team_name_raw": "Florida",
+        "value": 45.2,
+        "national_rank": 8
+      },
+      {
+        "rank": 8,
+        "team_id": "houston",
+        "team_name_raw": "Houston",
+        "value": 45.5,
+        "national_rank": 9
+      },
+      {
+        "rank": 61,
+        "team_id": "purdue",
+        "team_name_raw": "Purdue",
+        "value": 53.1,
+        "national_rank": 240
+      },
+      {
+        "rank": 62,
+        "team_id": "texas_am",
+        "team_name_raw": "Texas A&M",
+        "value": 53.1,
+        "national_rank": 241
+      },
+      {
+        "rank": 63,
+        "team_id": "santa_clara",
+        "team_name_raw": "Santa Clara",
+        "value": 53.2,
+        "national_rank": 244
+      },
+      {
+        "rank": 64,
+        "team_id": "ucf",
+        "team_name_raw": "UCF",
+        "value": 53.2,
+        "national_rank": 245
+      },
+      {
+        "rank": 65,
+        "team_id": "arkansas",
+        "team_name_raw": "Arkansas",
+        "value": 53.7,
+        "national_rank": 262
+      },
+      {
+        "rank": 66,
+        "team_id": "iowa",
+        "team_name_raw": "Iowa",
+        "value": 54.0,
+        "national_rank": 275
+      },
+      {
+        "rank": 67,
+        "team_id": "queens",
+        "team_name_raw": "Queens",
+        "value": 54.1,
+        "national_rank": 279
+      },
+      {
+        "rank": 68,
+        "team_id": "penn",
+        "team_name_raw": "Penn",
+        "value": 54.4,
+        "national_rank": 296
+      }
+    ],
+    "three_pt_fg_pct": [
+      {
+        "rank": 1,
+        "team_id": "northern_iowa",
+        "team_name_raw": "Northern Iowa",
+        "value": 28.9,
+        "national_rank": 3
+      },
+      {
+        "rank": 2,
+        "team_id": "cal_baptist",
+        "team_name_raw": "Cal Baptist",
+        "value": 29.7,
+        "national_rank": 6
+      },
+      {
+        "rank": 3,
+        "team_id": "nebraska",
+        "team_name_raw": "Nebraska",
+        "value": 29.9,
+        "national_rank": 7
+      },
+      {
+        "rank": 4,
+        "team_id": "saint_louis",
+        "team_name_raw": "Saint Louis",
+        "value": 30.0,
+        "national_rank": 8
+      },
+      {
+        "rank": 5,
+        "team_id": "michigan",
+        "team_name_raw": "Michigan",
+        "value": 30.2,
+        "national_rank": 10
+      },
+      {
+        "rank": 6,
+        "team_id": "uconn",
+        "team_name_raw": "Connecticut",
+        "value": 30.3,
+        "national_rank": 15
+      },
+      {
+        "rank": 7,
+        "team_id": "duke",
+        "team_name_raw": "Duke",
+        "value": 30.4,
+        "national_rank": 19
+      },
+      {
+        "rank": 8,
+        "team_id": "howard",
+        "team_name_raw": "Howard",
+        "value": 30.4,
+        "national_rank": 20
+      },
+      {
+        "rank": 61,
+        "team_id": "prairie_view",
+        "team_name_raw": "Prairie View A&M",
+        "value": 35.0,
+        "national_rank": 248
+      },
+      {
+        "rank": 62,
+        "team_id": "akron",
+        "team_name_raw": "Akron",
+        "value": 35.1,
+        "national_rank": 251
+      },
+      {
+        "rank": 63,
+        "team_id": "byu",
+        "team_name_raw": "BYU",
+        "value": 35.3,
+        "national_rank": 263
+      },
+      {
+        "rank": 64,
+        "team_id": "miami_fl",
+        "team_name_raw": "Miami FL",
+        "value": 35.4,
+        "national_rank": 270
+      },
+      {
+        "rank": 65,
+        "team_id": "nc_state",
+        "team_name_raw": "N.C. State",
+        "value": 35.6,
+        "national_rank": 284
+      },
+      {
+        "rank": 66,
+        "team_id": "queens",
+        "team_name_raw": "Queens",
+        "value": 35.8,
+        "national_rank": 294
+      },
+      {
+        "rank": 67,
+        "team_id": "texas",
+        "team_name_raw": "Texas",
+        "value": 36.0,
+        "national_rank": 301
+      },
+      {
+        "rank": 68,
+        "team_id": "missouri",
+        "team_name_raw": "Missouri",
+        "value": 36.5,
+        "national_rank": 326
+      },
+      {
+        "rank": 1,
+        "team_id": "cal_baptist",
+        "team_name_raw": "Cal Baptist",
+        "value": 31.7,
+        "national_rank": 9
+      },
+      {
+        "rank": 2,
+        "team_id": "lehigh",
+        "team_name_raw": "Lehigh",
+        "value": 32.2,
+        "national_rank": 12
+      },
+      {
+        "rank": 3,
+        "team_id": "hawaii",
+        "team_name_raw": "Hawaii",
+        "value": 32.4,
+        "national_rank": 15
+      },
+      {
+        "rank": 4,
+        "team_id": "prairie_view",
+        "team_name_raw": "Prairie View A&M",
+        "value": 32.7,
+        "national_rank": 17
+      },
+      {
+        "rank": 5,
+        "team_id": "liu",
+        "team_name_raw": "LIU",
+        "value": 33.2,
+        "national_rank": 22
+      },
+      {
+        "rank": 6,
+        "team_id": "texas",
+        "team_name_raw": "Texas",
+        "value": 33.3,
+        "national_rank": 23
+      },
+      {
+        "rank": 7,
+        "team_id": "florida",
+        "team_name_raw": "Florida",
+        "value": 33.7,
+        "national_rank": 28
+      },
+      {
+        "rank": 8,
+        "team_id": "st_johns",
+        "team_name_raw": "St. John's",
+        "value": 33.7,
+        "national_rank": 29
+      },
+      {
+        "rank": 61,
+        "team_id": "ucla",
+        "team_name_raw": "UCLA",
+        "value": 44.7,
+        "national_rank": 330
+      },
+      {
+        "rank": 62,
+        "team_id": "purdue",
+        "team_name_raw": "Purdue",
+        "value": 45.0,
+        "national_rank": 333
+      },
+      {
+        "rank": 63,
+        "team_id": "nc_state",
+        "team_name_raw": "N.C. State",
+        "value": 45.3,
+        "national_rank": 335
+      },
+      {
+        "rank": 64,
+        "team_id": "duke",
+        "team_name_raw": "Duke",
+        "value": 45.7,
+        "national_rank": 341
+      },
+      {
+        "rank": 65,
+        "team_id": "michigan_state",
+        "team_name_raw": "Michigan St.",
+        "value": 46.0,
+        "national_rank": 344
+      },
+      {
+        "rank": 66,
+        "team_id": "mcneese",
+        "team_name_raw": "McNeese St.",
+        "value": 46.8,
+        "national_rank": 351
+      },
+      {
+        "rank": 67,
+        "team_id": "smu",
+        "team_name_raw": "SMU",
+        "value": 47.2,
+        "national_rank": 354
+      },
+      {
+        "rank": 68,
+        "team_id": "nebraska",
+        "team_name_raw": "Nebraska",
+        "value": 49.3,
+        "national_rank": 361
+      },
+      {
+        "rank": 1,
+        "team_id": "illinois",
+        "team_name_raw": "Illinois",
+        "value": 20.6,
+        "national_rank": 1
+      },
+      {
+        "rank": 2,
+        "team_id": "duke",
+        "team_name_raw": "Duke",
+        "value": 23.7,
+        "national_rank": 2
+      },
+      {
+        "rank": 3,
+        "team_id": "north_carolina",
+        "team_name_raw": "North Carolina",
+        "value": 23.8,
+        "national_rank": 3
+      },
+      {
+        "rank": 4,
+        "team_id": "nebraska",
+        "team_name_raw": "Nebraska",
+        "value": 24.8,
+        "national_rank": 6
+      },
+      {
+        "rank": 5,
+        "team_id": "umbc",
+        "team_name_raw": "UMBC",
+        "value": 25.2,
+        "national_rank": 8
+      },
+      {
+        "rank": 6,
+        "team_id": "saint_marys",
+        "team_name_raw": "Saint Mary's",
+        "value": 25.7,
+        "national_rank": 11
+      },
+      {
+        "rank": 7,
+        "team_id": "purdue",
+        "team_name_raw": "Purdue",
+        "value": 26.0,
+        "national_rank": 13
+      },
+      {
+        "rank": 8,
+        "team_id": "michigan",
+        "team_name_raw": "Michigan",
+        "value": 26.3,
+        "national_rank": 16
+      },
+      {
+        "rank": 61,
+        "team_id": "idaho",
+        "team_name_raw": "Idaho",
+        "value": 39.2,
+        "national_rank": 290
+      },
+      {
+        "rank": 62,
+        "team_id": "uconn",
+        "team_name_raw": "Connecticut",
+        "value": 40.2,
+        "national_rank": 302
+      },
+      {
+        "rank": 63,
+        "team_id": "texas",
+        "team_name_raw": "Texas",
+        "value": 40.7,
+        "national_rank": 307
+      },
+      {
+        "rank": 64,
+        "team_id": "vanderbilt",
+        "team_name_raw": "Vanderbilt",
+        "value": 41.0,
+        "national_rank": 312
+      },
+      {
+        "rank": 65,
+        "team_id": "tennessee_state",
+        "team_name_raw": "Tennessee St.",
+        "value": 41.6,
+        "national_rank": 318
+      },
+      {
+        "rank": 66,
+        "team_id": "mcneese",
+        "team_name_raw": "McNeese St.",
+        "value": 42.1,
+        "national_rank": 324
+      },
+      {
+        "rank": 67,
+        "team_id": "prairie_view",
+        "team_name_raw": "Prairie View A&M",
+        "value": 43.9,
+        "national_rank": 344
+      },
+      {
+        "rank": 68,
+        "team_id": "kennesaw_state",
+        "team_name_raw": "Kennesaw St.",
+        "value": 47.5,
+        "national_rank": 358
+      },
+      {
+        "rank": 1,
+        "team_id": "mcneese",
+        "team_name_raw": "McNeese St.",
+        "value": 24.6,
+        "national_rank": 1
+      },
+      {
+        "rank": 2,
+        "team_id": "iowa_state",
+        "team_name_raw": "Iowa St.",
+        "value": 22.4,
+        "national_rank": 4
+      },
+      {
+        "rank": 3,
+        "team_id": "high_point",
+        "team_name_raw": "High Point",
+        "value": 21.9,
+        "national_rank": 5
+      },
+      {
+        "rank": 4,
+        "team_id": "howard",
+        "team_name_raw": "Howard",
+        "value": 21.3,
+        "national_rank": 8
+      },
+      {
+        "rank": 5,
+        "team_id": "houston",
+        "team_name_raw": "Houston",
+        "value": 21.0,
+        "national_rank": 13
+      },
+      {
+        "rank": 6,
+        "team_id": "iowa",
+        "team_name_raw": "Iowa",
+        "value": 21.0,
+        "national_rank": 14
+      },
+      {
+        "rank": 7,
+        "team_id": "utah_state",
+        "team_name_raw": "Utah St.",
+        "value": 20.6,
+        "national_rank": 16
+      },
+      {
+        "rank": 8,
+        "team_id": "gonzaga",
+        "team_name_raw": "Gonzaga",
+        "value": 20.5,
+        "national_rank": 17
+      },
+      {
+        "rank": 61,
+        "team_id": "texas_tech",
+        "team_name_raw": "Texas Tech",
+        "value": 14.7,
+        "national_rank": 309
+      },
+      {
+        "rank": 62,
+        "team_id": "wisconsin",
+        "team_name_raw": "Wisconsin",
+        "value": 14.4,
+        "national_rank": 324
+      },
+      {
+        "rank": 63,
+        "team_id": "kansas",
+        "team_name_raw": "Kansas",
+        "value": 14.0,
+        "national_rank": 335
+      },
+      {
+        "rank": 64,
+        "team_id": "furman",
+        "team_name_raw": "Furman",
+        "value": 13.7,
+        "national_rank": 343
+      },
+      {
+        "rank": 65,
+        "team_id": "north_carolina",
+        "team_name_raw": "North Carolina",
+        "value": 13.6,
+        "national_rank": 344
+      },
+      {
+        "rank": 66,
+        "team_id": "texas",
+        "team_name_raw": "Texas",
+        "value": 13.4,
+        "national_rank": 346
+      },
+      {
+        "rank": 67,
+        "team_id": "alabama",
+        "team_name_raw": "Alabama",
+        "value": 12.6,
+        "national_rank": 362
+      },
+      {
+        "rank": 68,
+        "team_id": "illinois",
+        "team_name_raw": "Illinois",
+        "value": 11.6,
+        "national_rank": 365
+      },
+      {
+        "rank": 1,
+        "team_id": "michigan_state",
+        "team_name_raw": "Michigan St.",
+        "value": 22.6,
+        "national_rank": 1
+      },
+      {
+        "rank": 2,
+        "team_id": "saint_marys",
+        "team_name_raw": "Saint Mary's",
+        "value": 23.8,
+        "national_rank": 4
+      },
+      {
+        "rank": 3,
+        "team_id": "idaho",
+        "team_name_raw": "Idaho",
+        "value": 24.2,
+        "national_rank": 5
+      },
+      {
+        "rank": 4,
+        "team_id": "duke",
+        "team_name_raw": "Duke",
+        "value": 24.8,
+        "national_rank": 8
+      },
+      {
+        "rank": 5,
+        "team_id": "florida",
+        "team_name_raw": "Florida",
+        "value": 24.8,
+        "national_rank": 7
+      },
+      {
+        "rank": 6,
+        "team_id": "hawaii",
+        "team_name_raw": "Hawaii",
+        "value": 25.0,
+        "national_rank": 10
+      },
+      {
+        "rank": 7,
+        "team_id": "umbc",
+        "team_name_raw": "UMBC",
+        "value": 25.6,
+        "national_rank": 15
+      },
+      {
+        "rank": 8,
+        "team_id": "clemson",
+        "team_name_raw": "Clemson",
+        "value": 25.7,
+        "national_rank": 17
+      },
+      {
+        "rank": 61,
+        "team_id": "ucla",
+        "team_name_raw": "UCLA",
+        "value": 32.4,
+        "national_rank": 278
+      },
+      {
+        "rank": 62,
+        "team_id": "texas_am",
+        "team_name_raw": "Texas A&M",
+        "value": 32.5,
+        "national_rank": 283
+      },
+      {
+        "rank": 63,
+        "team_id": "liu",
+        "team_name_raw": "LIU",
+        "value": 32.6,
+        "national_rank": 287
+      },
+      {
+        "rank": 64,
+        "team_id": "alabama",
+        "team_name_raw": "Alabama",
+        "value": 32.8,
+        "national_rank": 293
+      },
+      {
+        "rank": 65,
+        "team_id": "queens",
+        "team_name_raw": "Queens",
+        "value": 33.0,
+        "national_rank": 302
+      },
+      {
+        "rank": 66,
+        "team_id": "prairie_view",
+        "team_name_raw": "Prairie View A&M",
+        "value": 34.8,
+        "national_rank": 335
+      },
+      {
+        "rank": 67,
+        "team_id": "georgia",
+        "team_name_raw": "Georgia",
+        "value": 34.9,
+        "national_rank": 337
+      },
+      {
+        "rank": 68,
+        "team_id": "mcneese",
+        "team_name_raw": "McNeese St.",
+        "value": 35.0,
+        "national_rank": 339
+      }
+    ],
+    "adj_def_eff": [
+      {
+        "rank": 1,
+        "team_id": "duke",
+        "team_name_raw": "Duke",
+        "value": 90.8,
+        "national_rank": 1
+      },
+      {
+        "rank": 2,
+        "team_id": "michigan",
+        "team_name_raw": "Michigan",
+        "value": 91.0,
+        "national_rank": 2
+      },
+      {
+        "rank": 3,
+        "team_id": "arizona",
+        "team_name_raw": "Arizona",
+        "value": 91.4,
+        "national_rank": 3
+      },
+      {
+        "rank": 4,
+        "team_id": "florida",
+        "team_name_raw": "Florida",
+        "value": 92.3,
+        "national_rank": 4
+      },
+      {
+        "rank": 5,
+        "team_id": "houston",
+        "team_name_raw": "Houston",
+        "value": 92.4,
+        "national_rank": 5
+      },
+      {
+        "rank": 6,
+        "team_id": "iowa_state",
+        "team_name_raw": "Iowa St.",
+        "value": 92.6,
+        "national_rank": 6
+      },
+      {
+        "rank": 7,
+        "team_id": "nebraska",
+        "team_name_raw": "Nebraska",
+        "value": 93.5,
+        "national_rank": 7
+      },
+      {
+        "rank": 8,
+        "team_id": "gonzaga",
+        "team_name_raw": "Gonzaga",
+        "value": 94.0,
+        "national_rank": 9
+      },
+      {
+        "rank": 61,
+        "team_id": "troy",
+        "team_name_raw": "Troy",
+        "value": 109.0,
+        "national_rank": 181
+      },
+      {
+        "rank": 62,
+        "team_id": "umbc",
+        "team_name_raw": "UMBC",
+        "value": 109.2,
+        "national_rank": 186
+      },
+      {
+        "rank": 63,
+        "team_id": "kennesaw_state",
+        "team_name_raw": "Kennesaw St.",
+        "value": 109.5,
+        "national_rank": 192
+      },
+      {
+        "rank": 64,
+        "team_id": "liu",
+        "team_name_raw": "LIU",
+        "value": 109.8,
+        "national_rank": 197
+      },
+      {
+        "rank": 65,
+        "team_id": "prairie_view",
+        "team_name_raw": "Prairie View A&M",
+        "value": 111.4,
+        "national_rank": 227
+      },
+      {
+        "rank": 66,
+        "team_id": "tennessee_state",
+        "team_name_raw": "Tennessee St.",
+        "value": 111.9,
+        "national_rank": 239
+      },
+      {
+        "rank": 67,
+        "team_id": "lehigh",
+        "team_name_raw": "Lehigh",
+        "value": 112.8,
+        "national_rank": 262
+      },
+      {
+        "rank": 68,
+        "team_id": "queens",
+        "team_name_raw": "Queens",
+        "value": 117.1,
+        "national_rank": 316
+      }
+    ]
+  }
+}

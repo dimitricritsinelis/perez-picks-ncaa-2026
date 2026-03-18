@@ -1,0 +1,679 @@
+{
+  "meta": {
+    "source": "pdf_pages_57_58",
+    "team_count": 67,
+    "note": "Torvik efficiency home vs road. Offense=pts scored, Defense=pts allowed."
+  },
+  "entries": [
+    {
+      "team_id": "akron",
+      "team_name": "Akron",
+      "offense_home": 120.5,
+      "offense_road": 116.2,
+      "offense_diff": 4.3,
+      "defense_home": 109.9,
+      "defense_road": 103.4,
+      "defense_diff": 6.5
+    },
+    {
+      "team_id": "nebraska",
+      "team_name": "Nebraska",
+      "offense_home": 114.0,
+      "offense_road": 121.6,
+      "offense_diff": -7.6,
+      "defense_home": 91.2,
+      "defense_road": 96.0,
+      "defense_diff": -4.8
+    },
+    {
+      "team_id": "alabama",
+      "team_name": "Alabama",
+      "offense_home": 132.2,
+      "offense_road": 127.5,
+      "offense_diff": 4.7,
+      "defense_home": 102.4,
+      "defense_road": 102.1,
+      "defense_diff": 0.3
+    },
+    {
+      "team_id": "north_carolina",
+      "team_name": "North Carolina",
+      "offense_home": 122.2,
+      "offense_road": 119.4,
+      "offense_diff": 2.8,
+      "defense_home": 95.3,
+      "defense_road": 103.7,
+      "defense_diff": -8.4
+    },
+    {
+      "team_id": "arizona",
+      "team_name": "Arizona",
+      "offense_home": 124.5,
+      "offense_road": 127.8,
+      "offense_diff": -3.3,
+      "defense_home": 88.9,
+      "defense_road": 92.9,
+      "defense_diff": -4.0
+    },
+    {
+      "team_id": "north_dakota_state",
+      "team_name": "North Dakota St.",
+      "offense_home": 109.0,
+      "offense_road": 112.2,
+      "offense_diff": -3.2,
+      "defense_home": 104.4,
+      "defense_road": 106.8,
+      "defense_diff": -2.4
+    },
+    {
+      "team_id": "arkansas",
+      "team_name": "Arkansas",
+      "offense_home": 128.9,
+      "offense_road": 125.5,
+      "offense_diff": 3.4,
+      "defense_home": 100.7,
+      "defense_road": 101.9,
+      "defense_diff": -1.2
+    },
+    {
+      "team_id": "northern_iowa",
+      "team_name": "Northern Iowa",
+      "offense_home": 107.3,
+      "offense_road": 109.4,
+      "offense_diff": -2.1,
+      "defense_home": 100.2,
+      "defense_road": 95.4,
+      "defense_diff": 4.8
+    },
+    {
+      "team_id": "byu",
+      "team_name": "BYU",
+      "offense_home": 126.0,
+      "offense_road": 123.1,
+      "offense_diff": 2.9,
+      "defense_home": 104.6,
+      "defense_road": 101.8,
+      "defense_diff": 2.8
+    },
+    {
+      "team_id": "ohio_state",
+      "team_name": "Ohio State",
+      "offense_home": 125.5,
+      "offense_road": 123.0,
+      "offense_diff": 2.5,
+      "defense_home": 101.7,
+      "defense_road": 101.7,
+      "defense_diff": 0.0
+    },
+    {
+      "team_id": "cal_baptist",
+      "team_name": "Cal Baptist",
+      "offense_home": 107.3,
+      "offense_road": 107.3,
+      "offense_diff": 0.0,
+      "defense_home": 99.3,
+      "defense_road": 101.9,
+      "defense_diff": -2.6
+    },
+    {
+      "team_id": "penn",
+      "team_name": "Penn",
+      "offense_home": 103.3,
+      "offense_road": 110.2,
+      "offense_diff": -6.9,
+      "defense_home": 105.7,
+      "defense_road": 106.6,
+      "defense_diff": -0.9
+    },
+    {
+      "team_id": "clemson",
+      "team_name": "Clemson",
+      "offense_home": 114.5,
+      "offense_road": 117.3,
+      "offense_diff": -2.8,
+      "defense_home": 96.5,
+      "defense_road": 96.4,
+      "defense_diff": 0.1
+    },
+    {
+      "team_id": "prairie_view",
+      "team_name": "Prairie View A&M",
+      "offense_home": 95.8,
+      "offense_road": 103.8,
+      "offense_diff": -8.0,
+      "defense_home": 110.2,
+      "defense_road": 112.5,
+      "defense_diff": -2.3
+    },
+    {
+      "team_id": "duke",
+      "team_name": "Duke",
+      "offense_home": 126.7,
+      "offense_road": 127.2,
+      "offense_diff": -0.5,
+      "defense_home": 90.4,
+      "defense_road": 91.1,
+      "defense_diff": -0.7
+    },
+    {
+      "team_id": "purdue",
+      "team_name": "Purdue",
+      "offense_home": 130.5,
+      "offense_road": 133.6,
+      "offense_diff": -3.1,
+      "defense_home": 103.4,
+      "defense_road": 95.9,
+      "defense_diff": 7.5
+    },
+    {
+      "team_id": "florida",
+      "team_name": "Florida",
+      "offense_home": 123.2,
+      "offense_road": 126.2,
+      "offense_diff": -3.0,
+      "defense_home": 91.0,
+      "defense_road": 92.8,
+      "defense_diff": -1.8
+    },
+    {
+      "team_id": "queens",
+      "team_name": "Queens",
+      "offense_home": 119.5,
+      "offense_road": 111.0,
+      "offense_diff": 8.5,
+      "defense_home": 119.3,
+      "defense_road": 115.9,
+      "defense_diff": 3.4
+    },
+    {
+      "team_id": "furman",
+      "team_name": "Furman",
+      "offense_home": 104.7,
+      "offense_road": 107.9,
+      "offense_diff": -3.2,
+      "defense_home": 107.2,
+      "defense_road": 109.7,
+      "defense_diff": -2.5
+    },
+    {
+      "team_id": "saint_louis",
+      "team_name": "Saint Louis",
+      "offense_home": 125.0,
+      "offense_road": 114.0,
+      "offense_diff": 11.0,
+      "defense_home": 102.7,
+      "defense_road": 99.9,
+      "defense_diff": 2.8
+    },
+    {
+      "team_id": "georgia",
+      "team_name": "Georgia",
+      "offense_home": 123.4,
+      "offense_road": 123.5,
+      "offense_diff": -0.1,
+      "defense_home": 103.7,
+      "defense_road": 103.4,
+      "defense_diff": 0.3
+    },
+    {
+      "team_id": "saint_marys",
+      "team_name": "Saint Mary's",
+      "offense_home": 123.4,
+      "offense_road": 114.6,
+      "offense_diff": 8.8,
+      "defense_home": 96.8,
+      "defense_road": 98.4,
+      "defense_diff": -1.6
+    },
+    {
+      "team_id": "gonzaga",
+      "team_name": "Gonzaga",
+      "offense_home": 115.9,
+      "offense_road": 123.9,
+      "offense_diff": -8.0,
+      "defense_home": 88.3,
+      "defense_road": 97.1,
+      "defense_diff": -8.8
+    },
+    {
+      "team_id": "santa_clara",
+      "team_name": "Santa Clara",
+      "offense_home": 121.8,
+      "offense_road": 125.1,
+      "offense_diff": -3.3,
+      "defense_home": 100.2,
+      "defense_road": 104.8,
+      "defense_diff": -4.6
+    },
+    {
+      "team_id": "hawaii",
+      "team_name": "Hawai'i",
+      "offense_home": 104.7,
+      "offense_road": 108.6,
+      "offense_diff": -3.9,
+      "defense_home": 98.3,
+      "defense_road": 103.2,
+      "defense_diff": -4.9
+    },
+    {
+      "team_id": "siena",
+      "team_name": "Siena",
+      "offense_home": 109.3,
+      "offense_road": 104.6,
+      "offense_diff": 4.7,
+      "defense_home": 112.0,
+      "defense_road": 105.8,
+      "defense_diff": 6.2
+    },
+    {
+      "team_id": "smu",
+      "team_name": "SMU",
+      "offense_home": 124.8,
+      "offense_road": 120.2,
+      "offense_diff": 4.6,
+      "defense_home": 104.3,
+      "defense_road": 104.4,
+      "defense_diff": -0.1
+    },
+    {
+      "team_id": "hofstra",
+      "team_name": "Hofstra",
+      "offense_home": 108.5,
+      "offense_road": 115.1,
+      "offense_diff": -6.6,
+      "defense_home": 100.3,
+      "defense_road": 107.5,
+      "defense_diff": -7.2
+    },
+    {
+      "team_id": "south_florida",
+      "team_name": "South Florida",
+      "offense_home": 119.0,
+      "offense_road": 114.9,
+      "offense_diff": 4.1,
+      "defense_home": 102.6,
+      "defense_road": 101.1,
+      "defense_diff": 1.5
+    },
+    {
+      "team_id": "houston",
+      "team_name": "Houston",
+      "offense_home": 123.7,
+      "offense_road": 125.3,
+      "offense_diff": -1.6,
+      "defense_home": 88.7,
+      "defense_road": 94.3,
+      "defense_diff": -5.6
+    },
+    {
+      "team_id": "st_johns",
+      "team_name": "St. John's",
+      "offense_home": 116.3,
+      "offense_road": 123.1,
+      "offense_diff": -6.8,
+      "defense_home": 91.5,
+      "defense_road": 97.2,
+      "defense_diff": -5.7
+    },
+    {
+      "team_id": "howard",
+      "team_name": "Howard",
+      "offense_home": 107.1,
+      "offense_road": 99.2,
+      "offense_diff": 7.9,
+      "defense_home": 109.5,
+      "defense_road": 104.3,
+      "defense_diff": 5.2
+    },
+    {
+      "team_id": "tcu",
+      "team_name": "TCU",
+      "offense_home": 111.0,
+      "offense_road": 117.6,
+      "offense_diff": -6.6,
+      "defense_home": 98.7,
+      "defense_road": 99.5,
+      "defense_diff": -0.8
+    },
+    {
+      "team_id": "idaho",
+      "team_name": "Idaho",
+      "offense_home": 112.3,
+      "offense_road": 107.2,
+      "offense_diff": 5.1,
+      "defense_home": 112.0,
+      "defense_road": 103.9,
+      "defense_diff": 8.1
+    },
+    {
+      "team_id": "tennessee",
+      "team_name": "Tennessee",
+      "offense_home": 122.3,
+      "offense_road": 120.2,
+      "offense_diff": 2.1,
+      "defense_home": 94.4,
+      "defense_road": 95.6,
+      "defense_diff": -1.2
+    },
+    {
+      "team_id": "illinois",
+      "team_name": "Illinois",
+      "offense_home": 129.3,
+      "offense_road": 133.0,
+      "offense_diff": -3.7,
+      "defense_home": 97.0,
+      "defense_road": 98.7,
+      "defense_diff": -1.7
+    },
+    {
+      "team_id": "tennessee_state",
+      "team_name": "Tennessee State",
+      "offense_home": 108.3,
+      "offense_road": 105.7,
+      "offense_diff": 2.6,
+      "defense_home": 116.9,
+      "defense_road": 108.9,
+      "defense_diff": 8.0
+    },
+    {
+      "team_id": "iowa",
+      "team_name": "Iowa",
+      "offense_home": 121.0,
+      "offense_road": 122.4,
+      "offense_diff": -1.4,
+      "defense_home": 96.3,
+      "defense_road": 101.4,
+      "defense_diff": -5.1
+    },
+    {
+      "team_id": "texas",
+      "team_name": "Texas",
+      "offense_home": 122.5,
+      "offense_road": 124.5,
+      "offense_diff": -2.0,
+      "defense_home": 105.9,
+      "defense_road": 106.2,
+      "defense_diff": -0.3
+    },
+    {
+      "team_id": "iowa_state",
+      "team_name": "Iowa State",
+      "offense_home": 126.2,
+      "offense_road": 122.0,
+      "offense_diff": 4.2,
+      "defense_home": 95.3,
+      "defense_road": 90.9,
+      "defense_diff": 4.4
+    },
+    {
+      "team_id": "texas_am",
+      "team_name": "Texas A&M",
+      "offense_home": 121.8,
+      "offense_road": 117.2,
+      "offense_diff": 4.6,
+      "defense_home": 104.0,
+      "defense_road": 98.0,
+      "defense_diff": 6.0
+    },
+    {
+      "team_id": "kansas",
+      "team_name": "Kansas",
+      "offense_home": 122.5,
+      "offense_road": 113.8,
+      "offense_diff": 8.7,
+      "defense_home": 91.0,
+      "defense_road": 96.2,
+      "defense_diff": -5.2
+    },
+    {
+      "team_id": "texas_tech",
+      "team_name": "Texas Tech",
+      "offense_home": 126.3,
+      "offense_road": 124.7,
+      "offense_diff": 1.6,
+      "defense_home": 99.5,
+      "defense_road": 97.7,
+      "defense_diff": 1.8
+    },
+    {
+      "team_id": "kennesaw_state",
+      "team_name": "Kennesaw State",
+      "offense_home": 113.0,
+      "offense_road": 108.0,
+      "offense_diff": 5.0,
+      "defense_home": 108.3,
+      "defense_road": 109.8,
+      "defense_diff": -1.5
+    },
+    {
+      "team_id": "troy",
+      "team_name": "Troy",
+      "offense_home": 112.3,
+      "offense_road": 110.1,
+      "offense_diff": 2.2,
+      "defense_home": 108.8,
+      "defense_road": 108.4,
+      "defense_diff": 0.4
+    },
+    {
+      "team_id": "kentucky",
+      "team_name": "Kentucky",
+      "offense_home": 122.5,
+      "offense_road": 116.1,
+      "offense_diff": 6.4,
+      "defense_home": 97.9,
+      "defense_road": 101.2,
+      "defense_diff": -3.3
+    },
+    {
+      "team_id": "ucf",
+      "team_name": "UCF",
+      "offense_home": 123.5,
+      "offense_road": 115.7,
+      "offense_diff": 7.8,
+      "defense_home": 107.4,
+      "defense_road": 103.2,
+      "defense_diff": 4.2
+    },
+    {
+      "team_id": "lehigh",
+      "team_name": "Lehigh",
+      "offense_home": 103.4,
+      "offense_road": 100.2,
+      "offense_diff": 3.2,
+      "defense_home": 112.2,
+      "defense_road": 113.0,
+      "defense_diff": -0.8
+    },
+    {
+      "team_id": "ucla",
+      "team_name": "UCLA",
+      "offense_home": 123.6,
+      "offense_road": 123.1,
+      "offense_diff": 0.5,
+      "defense_home": 98.1,
+      "defense_road": 104.6,
+      "defense_diff": -6.5
+    },
+    {
+      "team_id": "liu",
+      "team_name": "LIU",
+      "offense_home": 105.1,
+      "offense_road": 102.9,
+      "offense_diff": 2.2,
+      "defense_home": 108.9,
+      "defense_road": 110.2,
+      "defense_diff": -1.3
+    },
+    {
+      "team_id": "uconn",
+      "team_name": "UConn",
+      "offense_home": 121.7,
+      "offense_road": 123.1,
+      "offense_diff": -1.4,
+      "defense_home": 93.6,
+      "defense_road": 94.0,
+      "defense_diff": -0.4
+    },
+    {
+      "team_id": "louisville",
+      "team_name": "Louisville",
+      "offense_home": 123.8,
+      "offense_road": 124.2,
+      "offense_diff": -0.4,
+      "defense_home": 95.1,
+      "defense_road": 100.1,
+      "defense_diff": -5.0
+    },
+    {
+      "team_id": "umbc",
+      "team_name": "UMBC",
+      "offense_home": 105.4,
+      "offense_road": 107.9,
+      "offense_diff": -2.5,
+      "defense_home": 110.2,
+      "defense_road": 109.8,
+      "defense_diff": 0.4
+    },
+    {
+      "team_id": "mcneese",
+      "team_name": "McNeese",
+      "offense_home": 115.7,
+      "offense_road": 111.8,
+      "offense_diff": 3.9,
+      "defense_home": 102.8,
+      "defense_road": 102.2,
+      "defense_diff": 0.6
+    },
+    {
+      "team_id": "utah_state",
+      "team_name": "Utah State",
+      "offense_home": 125.6,
+      "offense_road": 120.2,
+      "offense_diff": 5.4,
+      "defense_home": 103.3,
+      "defense_road": 100.1,
+      "defense_diff": 3.2
+    },
+    {
+      "team_id": "miami_fl",
+      "team_name": "Miami (FL)",
+      "offense_home": 119.9,
+      "offense_road": 120.4,
+      "offense_diff": -0.5,
+      "defense_home": 103.3,
+      "defense_road": 98.4,
+      "defense_diff": 4.9
+    },
+    {
+      "team_id": "vanderbilt",
+      "team_name": "Vanderbilt",
+      "offense_home": 126.0,
+      "offense_road": 127.7,
+      "offense_diff": -1.7,
+      "defense_home": 97.3,
+      "defense_road": 99.1,
+      "defense_diff": -1.8
+    },
+    {
+      "team_id": "miami_oh",
+      "team_name": "Miami (OH)",
+      "offense_home": 115.3,
+      "offense_road": 117.3,
+      "offense_diff": -2.0,
+      "defense_home": 108.5,
+      "defense_road": 106.4,
+      "defense_diff": 2.1
+    },
+    {
+      "team_id": "vcu",
+      "team_name": "VCU",
+      "offense_home": 118.1,
+      "offense_road": 119.3,
+      "offense_diff": -1.2,
+      "defense_home": 106.3,
+      "defense_road": 100.5,
+      "defense_diff": 5.8
+    },
+    {
+      "team_id": "michigan",
+      "team_name": "Michigan",
+      "offense_home": 129.3,
+      "offense_road": 125.9,
+      "offense_diff": 3.4,
+      "defense_home": 89.9,
+      "defense_road": 90.6,
+      "defense_diff": -0.7
+    },
+    {
+      "team_id": "villanova",
+      "team_name": "Villanova",
+      "offense_home": 122.2,
+      "offense_road": 117.1,
+      "offense_diff": 5.1,
+      "defense_home": 103.2,
+      "defense_road": 97.6,
+      "defense_diff": 5.6
+    },
+    {
+      "team_id": "michigan_state",
+      "team_name": "Michigan State",
+      "offense_home": 120.7,
+      "offense_road": 122.5,
+      "offense_diff": -1.8,
+      "defense_home": 91.5,
+      "defense_road": 98.4,
+      "defense_diff": -6.9
+    },
+    {
+      "team_id": "virginia",
+      "team_name": "Virginia",
+      "offense_home": 123.8,
+      "offense_road": 121.1,
+      "offense_diff": 2.7,
+      "defense_home": 96.1,
+      "defense_road": 95.7,
+      "defense_diff": 0.4
+    },
+    {
+      "team_id": "missouri",
+      "team_name": "Missouri",
+      "offense_home": 120.9,
+      "offense_road": 117.7,
+      "offense_diff": 3.2,
+      "defense_home": 103.1,
+      "defense_road": 103.2,
+      "defense_diff": -0.1
+    },
+    {
+      "team_id": "wisconsin",
+      "team_name": "Wisconsin",
+      "offense_home": 126.6,
+      "offense_road": 124.7,
+      "offense_diff": 1.9,
+      "defense_home": 99.2,
+      "defense_road": 103.1,
+      "defense_diff": -3.9
+    },
+    {
+      "team_id": "nc_state",
+      "team_name": "NC State",
+      "offense_home": 118.5,
+      "offense_road": 127.5,
+      "offense_diff": -9.0,
+      "defense_home": 98.9,
+      "defense_road": 107.5,
+      "defense_diff": -8.6
+    },
+    {
+      "team_id": "wright_state",
+      "team_name": "Wright State",
+      "offense_home": 111.4,
+      "offense_road": 112.4,
+      "offense_diff": -1.0,
+      "defense_home": 110.5,
+      "defense_road": 106.3,
+      "defense_diff": 4.2
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "readiness_status": "READY_WITH_WARNINGS",
+  "total_checks": 11,
+  "pass_count": 10,
+  "warn_count": 1,
+  "fail_count": 0,
+  "checks": [
+    {
+      "check": "team_count",
+      "status": "pass",
+      "details": "68 teams present"
+    },
+    {
+      "check": "seed_region_coverage",
+      "status": "pass",
+      "details": "All seeds in all regions"
+    },
+    {
+      "check": "no_duplicate_ids",
+      "status": "pass",
+      "details": "No duplicates"
+    },
+    {
+      "check": "eff_margin_consistency",
+      "status": "pass",
+      "details": "All margins consistent"
+    },
+    {
+      "check": "percentage_ranges",
+      "status": "pass",
+      "details": "All in [0, 100]"
+    },
+    {
+      "check": "rate_ranges",
+      "status": "pass",
+      "details": "All in [0, 1]"
+    },
+    {
+      "check": "rank_ranges",
+      "status": "warn",
+      "details": [
+        "[northern_iowa] poss_rank=365 outside [1, 364]",
+        "[illinois] force_to_pct_rank=365 outside [1, 364]"
+      ]
+    },
+    {
+      "check": "directional_transforms",
+      "status": "pass",
+      "details": "All transforms correct"
+    },
+    {
+      "check": "tier1_completeness",
+      "status": "pass",
+      "details": "Seeds 1-4 have all Tier 1 fields"
+    },
+    {
+      "check": "market_provenance",
+      "status": "pass",
+      "details": "54 teams have R1 lines with proper provenance"
+    },
+    {
+      "check": "s_curve_consistency",
+      "status": "pass",
+      "details": "67 teams with consistent S-curve data"
+    }
+  ]
+}

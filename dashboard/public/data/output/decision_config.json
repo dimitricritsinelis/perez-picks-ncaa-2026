@@ -1,0 +1,90 @@
+{
+  "tier_weights": {
+    "tier1": 0.6,
+    "tier2": 0.22,
+    "tier3": 0.13,
+    "tier4": 0.05
+  },
+  "tier1_subweights": {
+    "predictive_consensus": 0.3,
+    "adj_eff_margin": 0.2,
+    "balance_score": 0.15,
+    "market_power": 0.15,
+    "defense_quality": 0.1,
+    "neutral_road_competence": 0.1
+  },
+  "round_adjustments": {
+    "round_of_64": {
+      "note": "Allow matchup edges and market lines to matter more",
+      "tier3_boost": 0.03
+    },
+    "round_of_32": {
+      "note": "Slightly more baseline respect",
+      "tier3_boost": 0.01
+    },
+    "sweet_16": {
+      "note": "Increase baseline and balance weight",
+      "tier1_boost": 0.02,
+      "balance_emphasis": true
+    },
+    "elite_8": {
+      "note": "Strong baseline, defense, balance",
+      "tier1_boost": 0.03,
+      "defense_emphasis": true
+    },
+    "final_four": {
+      "note": "Strongest respect for title viability",
+      "use_title_candidate_score": true
+    },
+    "championship": {
+      "note": "Same as Final Four",
+      "use_title_candidate_score": true
+    }
+  },
+  "champion_viability": {
+    "min_predictive_consensus_pct": 70,
+    "min_balance_score": 0.5,
+    "min_defense_strength_pct": 40,
+    "max_missing_critical_count": 2,
+    "require_seed_1_to_4": false,
+    "note": "These are soft filters. A team failing one can still be viable if others are strong."
+  },
+  "upset_policy": {
+    "fixed_upset_quotas": false,
+    "require_composite_case": true,
+    "acceptable_drivers": [
+      "positive predictive consensus vs seed expectation",
+      "strong market support (close line or dog favored)",
+      "close baseline plus clear matchup edge"
+    ],
+    "penalize": [
+      "upset picks driven only by volatile style factors",
+      "upset picks based on ATS trends or historical narratives"
+    ]
+  },
+  "missing_data_policy": {
+    "action": "null_and_penalize",
+    "renormalize_available_weights": true,
+    "confidence_penalty_per_missing_tier1": 0.05,
+    "flag_threshold": 3
+  },
+  "probability_mapping": {
+    "method": "logistic",
+    "note": "Map composite edge to win probability. Conservative, monotonic.",
+    "calibration_anchors": {
+      "seed_1_vs_16": 0.97,
+      "seed_2_vs_15": 0.93,
+      "seed_3_vs_14": 0.85,
+      "seed_4_vs_13": 0.79,
+      "seed_5_vs_12": 0.65,
+      "seed_6_vs_11": 0.62,
+      "seed_7_vs_10": 0.6,
+      "seed_8_vs_9": 0.52
+    }
+  },
+  "confidence_mapping": {
+    "high": "strong_probability AND low_conflict AND data_quality > 0.80",
+    "medium": "moderate_edge OR some_conflict OR data_quality 0.60-0.80",
+    "low": "near_toss_up OR missing_critical >= 2 OR data_quality < 0.60"
+  }
+}

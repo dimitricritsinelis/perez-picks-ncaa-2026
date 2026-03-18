@@ -1,0 +1,226 @@
+# NCAA 2026 Tournament Pipeline Configuration
+# Used by: 07_engineer_features.py, 08_validate.py, 09_build_artifacts.py
+
+tournament:
+  name: "2026 NCAA Men's Basketball Tournament"
+  season_label: "2025-26"
+  team_count: 68
+  bracket_slots: 64
+  first_four_games: 4
+  regions: ["East", "West", "South", "Midwest"]
+
+# PDF source metadata
+pdf:
+  filename: "2026_NCAA_Tournament_Guide.pdf"
+  author: "Matt Eisenberg (@Matteise)"
+  source_type: "third_party_compiled_guide"
+  upstream_sources:
+    - "Bart Torvik"
+    - "KenPom"
+    - "ESPN BPI"
+    - "EvanMiya"
+    - "NCAA NET"
+    - "KPI"
+    - "Strength of Record"
+    - "VSIN / DraftKings (lines)"
+    - "Covers (ATS/O-U)"
+  market_snapshot_note: "Lines from VSIN/DraftKings, pre-tournament print. No timestamp granularity."
+
+# Decision tier weights for downstream bracket pass
+decision_config:
+  tier_weights:
+    tier1: 0.60
+    tier2: 0.22
+    tier3: 0.13
+    tier4: 0.05
+
+  tier1_subweights:
+    predictive_consensus: 0.30
+    adj_eff_margin: 0.20
+    balance_score: 0.15
+    market_power: 0.15  # will be low-signal without futures
+    defense_quality: 0.10
+    neutral_road_competence: 0.10
+
+  round_adjustments:
+    round_of_64:
+      note: "Allow matchup edges and market lines to matter more"
+      tier3_boost: 0.03  # shift from tier1 to tier3
+    round_of_32:
+      note: "Slightly more baseline respect"
+      tier3_boost: 0.01
+    sweet_16:
+      note: "Increase baseline and balance weight"
+      tier1_boost: 0.02
+      balance_emphasis: true
+    elite_8:
+      note: "Strong baseline, defense, balance"
+      tier1_boost: 0.03
+      defense_emphasis: true
+    final_four:
+      note: "Strongest respect for title viability"
+      use_title_candidate_score: true
+    championship:
+      note: "Same as Final Four"
+      use_title_candidate_score: true
+
+  champion_viability:
+    min_predictive_consensus_pct: 70
+    min_balance_score: 0.50
+    min_defense_strength_pct: 40
+    max_missing_critical_count: 2
+    require_seed_1_to_4: false  # don't hard-code, but weight heavily
+    note: "These are soft filters. A team failing one can still be viable if others are strong."
+
+  upset_policy:
+    fixed_upset_quotas: false
+    require_composite_case: true
+    acceptable_drivers:
+      - "positive predictive consensus vs seed expectation"
+      - "strong market support (close line or dog favored)"
+      - "close baseline plus clear matchup edge"
+    penalize:
+      - "upset picks driven only by volatile style factors"
+      - "upset picks based on ATS trends or historical narratives"
+
+  missing_data_policy:
+    action: "null_and_penalize"
+    renormalize_available_weights: true
+    confidence_penalty_per_missing_tier1: 0.05
+    flag_threshold: 3  # missing_critical_count >= 3 triggers heavy flag
+
+  probability_mapping:
+    method: "logistic"
+    note: "Map composite edge to win probability. Conservative, monotonic."
+    calibration_anchors:
+      seed_1_vs_16: 0.97
+      seed_2_vs_15: 0.93
+      seed_3_vs_14: 0.85
+      seed_4_vs_13: 0.79
+      seed_5_vs_12: 0.65
+      seed_6_vs_11: 0.62
+      seed_7_vs_10: 0.60
+      seed_8_vs_9: 0.52
+
+  confidence_mapping:
+    high: "strong_probability AND low_conflict AND data_quality > 0.80"
+    medium: "moderate_edge OR some_conflict OR data_quality 0.60-0.80"
+    low: "near_toss_up OR missing_critical >= 2 OR data_quality < 0.60"
+
+# Feature engineering thresholds
+engineering:
+  percentile_basis: 68  # rank among tournament teams
+
+  volatility_components:
+    three_pa_dependence_threshold: 45.0   # 3PA/FGA% above this = high
+    ft_weakness_threshold: 65.0           # FT% below this = weak
+    turnover_risk_threshold: 20.0         # TO% above this = risky
+
+  s_curve_flags:
+    underseeded_threshold: 2   # S-DIFF > 2
+    overseeded_threshold: -2   # S-DIFF < -2
+
+  title_candidate_weights:
+    predictive_consensus_pct: 0.35
+    balance_score: 0.25
+    defense_strength_pct: 0.25
+    market_power: 0.15
+
+  deep_run_weights:
+    predictive_consensus_pct: 0.30
+    balance_score: 0.20
+    defense_strength_pct: 0.20
+    road_resilience: 0.15
+    market_power: 0.15
+
+  fragility_weights:
+    weak_defense_vs_seed: 0.30
+    high_volatility: 0.25
+    overseeded: 0.25
+    low_balance: 0.20
+
+# Validation thresholds
+validation:
+  adj_eff_margin_tolerance: 0.5  # |margin - (off - def)| must be < this
+  pct_range: [0, 100]
+  rate_range: [0, 1]
+  rank_range_tournament: [1, 68]
+  rank_range_national: [1, 364]
+  required_tier1_fields:
+    - "predictive_consensus_score"
+    - "adj_eff_margin"
+    - "adj_off_eff"
+    - "adj_def_eff"
+    - "balance_score"
+  required_tier2_fields:
+    - "efg_off"
+    - "efg_def"
+    - "ball_security"
+    - "force_tov"
+
+# Handoff field whitelist (only these go into prompt2_handoff.json per team)
+handoff_whitelist:
+  identifiers:
+    - team_id
+    - team_name
+    - seed
+    - region
+    - conference
+    - play_in_flag
+    - record
+  tier1:
+    - predictive_consensus_score
+    - predictive_consensus_pct
+    - adj_off_eff
+    - adj_def_eff
+    - adj_eff_margin
+    - balance_score
+    - r1_implied_win_prob
+    - market_power_score
+  tier2:
+    - efg_off
+    - efg_def
+    - ball_security
+    - force_tov
+    - orb_rate
+    - def_rebounding
+    - ftr_off
+    - foul_avoidance_def
+  tier3:
+    - three_pa_rate_off
+    - three_pa_rate_def
+    - tempo
+    - pct_pts_paint_off
+    - pct_pts_fastbreak_off
+    - s_curve_diff
+    - underseeded_flag
+    - overseeded_flag
+  tier4:
+    - experience_index
+    - minutes_concentration
+    - close_game_record
+    - home_road_off_diff
+    - home_road_def_diff
+  derived:
+    - title_candidate_score
+    - deep_run_score
+    - volatility_score
+    - favorite_fragility_score
+  quality:
+    - data_quality_score
+    - missing_critical_count
+    - uncertainty_flags
+    - provenance_summary
+
+# Handoff field blacklist (never include in handoff)
+handoff_blacklist:
+  - raw_ppg
+  - raw_ppg_opp
+  - ats_record
+  - ou_record
+  - coach_pase
+  - historical_seed_trends
+  - conference_tournament_results
+  - full_game_log
+  - full_schedule
+  - full_player_table

@@ -1,0 +1,253 @@
+{
+  "team_id": {
+    "tier": "identifier",
+    "type": "string",
+    "description": "Canonical team identifier"
+  },
+  "team_name": {
+    "tier": "identifier",
+    "type": "string",
+    "description": "Display name"
+  },
+  "seed": {
+    "tier": "identifier",
+    "type": "int",
+    "range": "1-16",
+    "description": "Tournament seed"
+  },
+  "region": {
+    "tier": "identifier",
+    "type": "string",
+    "description": "Tournament region"
+  },
+  "conference": {
+    "tier": "identifier",
+    "type": "string",
+    "description": "Conference affiliation"
+  },
+  "play_in_flag": {
+    "tier": "identifier",
+    "type": "bool",
+    "description": "First Four participant"
+  },
+  "record": {
+    "tier": "identifier",
+    "type": "string",
+    "description": "Season record (W-L)"
+  },
+  "predictive_consensus_score": {
+    "tier": 1,
+    "type": "float",
+    "range": "0-1",
+    "higher_is_better": true,
+    "formula": "median(percentile for each ranking system)",
+    "components": "BPI,EM,KPI,NET,POM,SOR,TR,WAB-T,WAB-N,AVG"
+  },
+  "predictive_consensus_pct": {
+    "tier": 1,
+    "type": "float",
+    "range": "0-100",
+    "higher_is_better": true,
+    "formula": "predictive_consensus_score * 100"
+  },
+  "adj_off_eff": {
+    "tier": 1,
+    "type": "float",
+    "range": "90-140",
+    "higher_is_better": true,
+    "description": "Adjusted offensive efficiency (points per 100 possessions)"
+  },
+  "adj_def_eff": {
+    "tier": 1,
+    "type": "float",
+    "range": "80-130",
+    "higher_is_better": false,
+    "description": "Adjusted defensive efficiency (lower = better)"
+  },
+  "adj_eff_margin": {
+    "tier": 1,
+    "type": "float",
+    "higher_is_better": true,
+    "formula": "adj_off_eff - adj_def_eff"
+  },
+  "balance_score": {
+    "tier": 1,
+    "type": "float",
+    "range": "0-1",
+    "higher_is_better": true,
+    "formula": "min(offense_strength_pct, defense_strength_pct)"
+  },
+  "r1_implied_win_prob": {
+    "tier": 1,
+    "type": "float",
+    "range": "0-1",
+    "higher_is_better": true,
+    "formula": "de-vigged moneyline probability for R1 matchup"
+  },
+  "market_power_score": {
+    "tier": 1,
+    "type": "float",
+    "range": "0-1",
+    "higher_is_better": true,
+    "description": "Null without futures data. Only R1 implied prob available."
+  },
+  "efg_off": {
+    "tier": 2,
+    "type": "float",
+    "range": "0-100",
+    "higher_is_better": true,
+    "description": "Effective FG% offense"
+  },
+  "efg_def": {
+    "tier": 2,
+    "type": "float",
+    "range": "0-100",
+    "higher_is_better": false,
+    "description": "Effective FG% defense (lower = better)"
+  },
+  "ball_security": {
+    "tier": 2,
+    "type": "float",
+    "range": "0-1",
+    "higher_is_better": true,
+    "formula": "1 - turnover_pct/100"
+  },
+  "force_tov": {
+    "tier": 2,
+    "type": "float",
+    "range": "0-1",
+    "higher_is_better": true,
+    "formula": "force_to_pct/100"
+  },
+  "orb_rate": {
+    "tier": 2,
+    "type": "float",
+    "range": "0-1",
+    "higher_is_better": true,
+    "formula": "off_reb_pct/100"
+  },
+  "def_rebounding": {
+    "tier": 2,
+    "type": "float",
+    "range": "0-1",
+    "higher_is_better": true,
+    "formula": "1 - opp_oreb_pct/100"
+  },
+  "ftr_off": {
+    "tier": 2,
+    "type": "float",
+    "range": "0-1",
+    "higher_is_better": true,
+    "formula": "fta_fga_pct/100"
+  },
+  "foul_avoidance_def": {
+    "tier": 2,
+    "type": "float",
+    "range": "0-1",
+    "higher_is_better": true,
+    "formula": "1 - opp_fta_fga_pct/100"
+  },
+  "three_pa_rate_off": {
+    "tier": 3,
+    "type": "float",
+    "description": "3PA/FGA% offense"
+  },
+  "three_pa_rate_def": {
+    "tier": 3,
+    "type": "float",
+    "description": "3PA/FGA% defense"
+  },
+  "tempo": {
+    "tier": 3,
+    "type": "float",
+    "description": "Possessions per game"
+  },
+  "pct_pts_paint_off": {
+    "tier": 3,
+    "type": "float",
+    "description": "% of points in paint (offense)"
+  },
+  "pct_pts_fastbreak_off": {
+    "tier": 3,
+    "type": "float",
+    "description": "% of points from fast break (offense)"
+  },
+  "s_curve_diff": {
+    "tier": 3,
+    "type": "int",
+    "description": "S-Curve positioning difference (positive = underseeded)"
+  },
+  "underseeded_flag": {
+    "tier": 3,
+    "type": "bool"
+  },
+  "overseeded_flag": {
+    "tier": 3,
+    "type": "bool"
+  },
+  "experience_index": {
+    "tier": 4,
+    "type": "float",
+    "range": "1-5",
+    "higher_is_better": true,
+    "formula": "MPG-weighted average of year (FR=1..GR=5)"
+  },
+  "minutes_concentration": {
+    "tier": 4,
+    "type": "float",
+    "range": "0-1",
+    "description": "Top 3 players' MPG share"
+  },
+  "close_game_record": {
+    "tier": 4,
+    "type": "string"
+  },
+  "home_road_off_diff": {
+    "tier": 4,
+    "type": "float"
+  },
+  "home_road_def_diff": {
+    "tier": 4,
+    "type": "float"
+  },
+  "title_candidate_score": {
+    "tier": "derived",
+    "type": "float",
+    "range": "0-1",
+    "formula": "weighted(predictive, balance, defense, market)"
+  },
+  "deep_run_score": {
+    "tier": "derived",
+    "type": "float",
+    "range": "0-1"
+  },
+  "volatility_score": {
+    "tier": "derived",
+    "type": "float",
+    "range": "0-1",
+    "description": "Higher = more volatile"
+  },
+  "favorite_fragility_score": {
+    "tier": "derived",
+    "type": "float",
+    "range": "0-1",
+    "description": "Seeds 1-6 only. Higher = more fragile."
+  },
+  "data_quality_score": {
+    "tier": "quality",
+    "type": "float",
+    "range": "0-1"
+  },
+  "missing_critical_count": {
+    "tier": "quality",
+    "type": "int"
+  },
+  "uncertainty_flags": {
+    "tier": "quality",
+    "type": "list"
+  },
+  "provenance_summary": {
+    "tier": "quality",
+    "type": "list"
+  }
+}

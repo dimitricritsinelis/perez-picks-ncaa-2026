@@ -1,0 +1,725 @@
+{
+  "meta": {
+    "source": "pdf_page_59",
+    "cross_reference": "pdf_page_3",
+    "team_count": 68,
+    "play_in_count": 8,
+    "validation_issues": []
+  },
+  "first_four": [
+    {
+      "slot": "Midwest_16",
+      "teams": [
+        "umbc",
+        "howard"
+      ],
+      "seed": 16
+    },
+    {
+      "slot": "South_16",
+      "teams": [
+        "prairie_view",
+        "lehigh"
+      ],
+      "seed": 16
+    },
+    {
+      "slot": "West_11",
+      "teams": [
+        "nc_state",
+        "texas"
+      ],
+      "seed": 11
+    },
+    {
+      "slot": "Midwest_11",
+      "teams": [
+        "miami_oh",
+        "smu"
+      ],
+      "seed": 11
+    }
+  ],
+  "teams": [
+    {
+      "team_id": "duke",
+      "team_name": "Duke",
+      "seed": 1,
+      "region": "East",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "siena",
+      "team_name": "Siena",
+      "seed": 16,
+      "region": "East",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "uconn",
+      "team_name": "UConn",
+      "seed": 2,
+      "region": "East",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "furman",
+      "team_name": "Furman",
+      "seed": 15,
+      "region": "East",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "michigan_state",
+      "team_name": "Michigan State",
+      "seed": 3,
+      "region": "East",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "north_dakota_state",
+      "team_name": "North Dakota St.",
+      "seed": 14,
+      "region": "East",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "kansas",
+      "team_name": "Kansas",
+      "seed": 4,
+      "region": "East",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "cal_baptist",
+      "team_name": "Cal Baptist",
+      "seed": 13,
+      "region": "East",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "st_johns",
+      "team_name": "St. John's",
+      "seed": 5,
+      "region": "East",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "northern_iowa",
+      "team_name": "Northern Iowa",
+      "seed": 12,
+      "region": "East",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "louisville",
+      "team_name": "Louisville",
+      "seed": 6,
+      "region": "East",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "south_florida",
+      "team_name": "South Florida",
+      "seed": 11,
+      "region": "East",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "ucla",
+      "team_name": "UCLA",
+      "seed": 7,
+      "region": "East",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "ucf",
+      "team_name": "UCF",
+      "seed": 10,
+      "region": "East",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "ohio_state",
+      "team_name": "Ohio State",
+      "seed": 8,
+      "region": "East",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "tcu",
+      "team_name": "TCU",
+      "seed": 9,
+      "region": "East",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "arizona",
+      "team_name": "Arizona",
+      "seed": 1,
+      "region": "West",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "liu",
+      "team_name": "LIU",
+      "seed": 16,
+      "region": "West",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "purdue",
+      "team_name": "Purdue",
+      "seed": 2,
+      "region": "West",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "queens",
+      "team_name": "Queens",
+      "seed": 15,
+      "region": "West",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "gonzaga",
+      "team_name": "Gonzaga",
+      "seed": 3,
+      "region": "West",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "kennesaw_state",
+      "team_name": "Kennesaw State",
+      "seed": 14,
+      "region": "West",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "arkansas",
+      "team_name": "Arkansas",
+      "seed": 4,
+      "region": "West",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "hawaii",
+      "team_name": "Hawai'i",
+      "seed": 13,
+      "region": "West",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "wisconsin",
+      "team_name": "Wisconsin",
+      "seed": 5,
+      "region": "West",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "high_point",
+      "team_name": "High Point",
+      "seed": 12,
+      "region": "West",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "byu",
+      "team_name": "BYU",
+      "seed": 6,
+      "region": "West",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "nc_state",
+      "team_name": "NC State",
+      "seed": 11,
+      "region": "West",
+      "play_in_flag": true,
+      "play_in_group": "West_11",
+      "play_in_opponent": "texas",
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "texas",
+      "team_name": "Texas",
+      "seed": 11,
+      "region": "West",
+      "play_in_flag": true,
+      "play_in_group": "West_11",
+      "play_in_opponent": "nc_state",
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "miami_fl",
+      "team_name": "Miami (FL)",
+      "seed": 7,
+      "region": "West",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "missouri",
+      "team_name": "Missouri",
+      "seed": 10,
+      "region": "West",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "villanova",
+      "team_name": "Villanova",
+      "seed": 8,
+      "region": "West",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "utah_state",
+      "team_name": "Utah State",
+      "seed": 9,
+      "region": "West",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "michigan",
+      "team_name": "Michigan",
+      "seed": 1,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "howard",
+      "team_name": "Howard",
+      "seed": 16,
+      "region": "Midwest",
+      "play_in_flag": true,
+      "play_in_group": "Midwest_16",
+      "play_in_opponent": "umbc",
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "umbc",
+      "team_name": "UMBC",
+      "seed": 16,
+      "region": "Midwest",
+      "play_in_flag": true,
+      "play_in_group": "Midwest_16",
+      "play_in_opponent": "howard",
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "iowa_state",
+      "team_name": "Iowa State",
+      "seed": 2,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "tennessee_state",
+      "team_name": "Tennessee State",
+      "seed": 15,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "virginia",
+      "team_name": "Virginia",
+      "seed": 3,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "wright_state",
+      "team_name": "Wright State",
+      "seed": 14,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "alabama",
+      "team_name": "Alabama",
+      "seed": 4,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "hofstra",
+      "team_name": "Hofstra",
+      "seed": 13,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "texas_tech",
+      "team_name": "Texas Tech",
+      "seed": 5,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "akron",
+      "team_name": "Akron",
+      "seed": 12,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "tennessee",
+      "team_name": "Tennessee",
+      "seed": 6,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "miami_oh",
+      "team_name": "Miami (OH)",
+      "seed": 11,
+      "region": "Midwest",
+      "play_in_flag": true,
+      "play_in_group": "Midwest_11",
+      "play_in_opponent": "smu",
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "smu",
+      "team_name": "SMU",
+      "seed": 11,
+      "region": "Midwest",
+      "play_in_flag": true,
+      "play_in_group": "Midwest_11",
+      "play_in_opponent": "miami_oh",
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "kentucky",
+      "team_name": "Kentucky",
+      "seed": 7,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "santa_clara",
+      "team_name": "Santa Clara",
+      "seed": 10,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "georgia",
+      "team_name": "Georgia",
+      "seed": 8,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "saint_louis",
+      "team_name": "Saint Louis",
+      "seed": 9,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "florida",
+      "team_name": "Florida",
+      "seed": 1,
+      "region": "South",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "lehigh",
+      "team_name": "Lehigh",
+      "seed": 16,
+      "region": "South",
+      "play_in_flag": true,
+      "play_in_group": "South_16",
+      "play_in_opponent": "prairie_view",
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "prairie_view",
+      "team_name": "Prairie View A&M",
+      "seed": 16,
+      "region": "South",
+      "play_in_flag": true,
+      "play_in_group": "South_16",
+      "play_in_opponent": "lehigh",
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "houston",
+      "team_name": "Houston",
+      "seed": 2,
+      "region": "South",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "idaho",
+      "team_name": "Idaho",
+      "seed": 15,
+      "region": "South",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "illinois",
+      "team_name": "Illinois",
+      "seed": 3,
+      "region": "South",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "penn",
+      "team_name": "Penn",
+      "seed": 14,
+      "region": "South",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "nebraska",
+      "team_name": "Nebraska",
+      "seed": 4,
+      "region": "South",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "troy",
+      "team_name": "Troy",
+      "seed": 13,
+      "region": "South",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "vanderbilt",
+      "team_name": "Vanderbilt",
+      "seed": 5,
+      "region": "South",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "mcneese",
+      "team_name": "McNeese",
+      "seed": 12,
+      "region": "South",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "north_carolina",
+      "team_name": "North Carolina",
+      "seed": 6,
+      "region": "South",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "vcu",
+      "team_name": "VCU",
+      "seed": 11,
+      "region": "South",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "saint_marys",
+      "team_name": "Saint Mary's",
+      "seed": 7,
+      "region": "South",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "texas_am",
+      "team_name": "Texas A&M",
+      "seed": 10,
+      "region": "South",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "clemson",
+      "team_name": "Clemson",
+      "seed": 8,
+      "region": "South",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    },
+    {
+      "team_id": "iowa",
+      "team_name": "Iowa",
+      "seed": 9,
+      "region": "South",
+      "play_in_flag": false,
+      "play_in_group": null,
+      "play_in_opponent": null,
+      "source": "pdf_p59"
+    }
+  ]
+}

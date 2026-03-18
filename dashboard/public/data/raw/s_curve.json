@@ -1,0 +1,477 @@
+{
+  "meta": {
+    "source": "pdf_page_11",
+    "team_count": 67
+  },
+  "entries": [
+    {
+      "team_id": "akron",
+      "team_name": "Akron",
+      "s_diff": 1,
+      "expected_s_curve": 47,
+      "actual_s_curve": 48
+    },
+    {
+      "team_id": "nc_state",
+      "team_name": "NC State",
+      "s_diff": 4,
+      "expected_s_curve": 37,
+      "actual_s_curve": 41
+    },
+    {
+      "team_id": "alabama",
+      "team_name": "Alabama",
+      "s_diff": -3,
+      "expected_s_curve": 17,
+      "actual_s_curve": 14
+    },
+    {
+      "team_id": "nebraska",
+      "team_name": "Nebraska",
+      "s_diff": -3,
+      "expected_s_curve": 16,
+      "actual_s_curve": 13
+    },
+    {
+      "team_id": "arizona",
+      "team_name": "Arizona",
+      "s_diff": -1,
+      "expected_s_curve": 3,
+      "actual_s_curve": 2
+    },
+    {
+      "team_id": "north_carolina",
+      "team_name": "North Carolina",
+      "s_diff": -2,
+      "expected_s_curve": 24,
+      "actual_s_curve": 22
+    },
+    {
+      "team_id": "arkansas",
+      "team_name": "Arkansas",
+      "s_diff": 2,
+      "expected_s_curve": 14,
+      "actual_s_curve": 16
+    },
+    {
+      "team_id": "north_dakota_state",
+      "team_name": "North Dakota St.",
+      "s_diff": 1,
+      "expected_s_curve": 54,
+      "actual_s_curve": 55
+    },
+    {
+      "team_id": "byu",
+      "team_name": "BYU",
+      "s_diff": 1,
+      "expected_s_curve": 23,
+      "actual_s_curve": 24
+    },
+    {
+      "team_id": "northern_iowa",
+      "team_name": "Northern Iowa",
+      "s_diff": -1,
+      "expected_s_curve": 50,
+      "actual_s_curve": 49
+    },
+    {
+      "team_id": "cal_baptist",
+      "team_name": "Cal Baptist",
+      "s_diff": -1,
+      "expected_s_curve": 52,
+      "actual_s_curve": 51
+    },
+    {
+      "team_id": "ohio_state",
+      "team_name": "Ohio State",
+      "s_diff": 3,
+      "expected_s_curve": 28,
+      "actual_s_curve": 31
+    },
+    {
+      "team_id": "clemson",
+      "team_name": "Clemson",
+      "s_diff": -2,
+      "expected_s_curve": 31,
+      "actual_s_curve": 29
+    },
+    {
+      "team_id": "penn",
+      "team_name": "Penn",
+      "s_diff": 0,
+      "expected_s_curve": 56,
+      "actual_s_curve": 56
+    },
+    {
+      "team_id": "uconn",
+      "team_name": "UConn",
+      "s_diff": -1,
+      "expected_s_curve": 7,
+      "actual_s_curve": 6
+    },
+    {
+      "team_id": "prairie_view",
+      "team_name": "Prairie View A&M",
+      "s_diff": 0,
+      "expected_s_curve": 68,
+      "actual_s_curve": 68
+    },
+    {
+      "team_id": "duke",
+      "team_name": "Duke",
+      "s_diff": 0,
+      "expected_s_curve": 1,
+      "actual_s_curve": 1
+    },
+    {
+      "team_id": "purdue",
+      "team_name": "Purdue",
+      "s_diff": 2,
+      "expected_s_curve": 6,
+      "actual_s_curve": 8
+    },
+    {
+      "team_id": "florida",
+      "team_name": "Florida",
+      "s_diff": 0,
+      "expected_s_curve": 4,
+      "actual_s_curve": 4
+    },
+    {
+      "team_id": "queens",
+      "team_name": "Queens",
+      "s_diff": -2,
+      "expected_s_curve": 64,
+      "actual_s_curve": 62
+    },
+    {
+      "team_id": "furman",
+      "team_name": "Furman",
+      "s_diff": -2,
+      "expected_s_curve": 63,
+      "actual_s_curve": 61
+    },
+    {
+      "team_id": "saint_louis",
+      "team_name": "Saint Louis",
+      "s_diff": 0,
+      "expected_s_curve": 35,
+      "actual_s_curve": 35
+    },
+    {
+      "team_id": "georgia",
+      "team_name": "Georgia",
+      "s_diff": -2,
+      "expected_s_curve": 34,
+      "actual_s_curve": 32
+    },
+    {
+      "team_id": "saint_marys",
+      "team_name": "Saint Mary's",
+      "s_diff": 1,
+      "expected_s_curve": 25,
+      "actual_s_curve": 26
+    },
+    {
+      "team_id": "gonzaga",
+      "team_name": "Gonzaga",
+      "s_diff": 1,
+      "expected_s_curve": 10,
+      "actual_s_curve": 11
+    },
+    {
+      "team_id": "santa_clara",
+      "team_name": "Santa Clara",
+      "s_diff": 1,
+      "expected_s_curve": 36,
+      "actual_s_curve": 37
+    },
+    {
+      "team_id": "hawaii",
+      "team_name": "Hawai'i",
+      "s_diff": 1,
+      "expected_s_curve": 53,
+      "actual_s_curve": 54
+    },
+    {
+      "team_id": "siena",
+      "team_name": "Siena",
+      "s_diff": 1,
+      "expected_s_curve": 62,
+      "actual_s_curve": 63
+    },
+    {
+      "team_id": "high_point",
+      "team_name": "High Point",
+      "s_diff": 1,
+      "expected_s_curve": 49,
+      "actual_s_curve": 50
+    },
+    {
+      "team_id": "smu",
+      "team_name": "SMU",
+      "s_diff": 2,
+      "expected_s_curve": 41,
+      "actual_s_curve": 43
+    },
+    {
+      "team_id": "hofstra",
+      "team_name": "Hofstra",
+      "s_diff": 1,
+      "expected_s_curve": 51,
+      "actual_s_curve": 52
+    },
+    {
+      "team_id": "south_florida",
+      "team_name": "South Florida",
+      "s_diff": 1,
+      "expected_s_curve": 45,
+      "actual_s_curve": 46
+    },
+    {
+      "team_id": "houston",
+      "team_name": "Houston",
+      "s_diff": 0,
+      "expected_s_curve": 5,
+      "actual_s_curve": 5
+    },
+    {
+      "team_id": "st_johns",
+      "team_name": "St. John's",
+      "s_diff": 3,
+      "expected_s_curve": 15,
+      "actual_s_curve": 18
+    },
+    {
+      "team_id": "howard",
+      "team_name": "Howard",
+      "s_diff": 0,
+      "expected_s_curve": 65,
+      "actual_s_curve": 65
+    },
+    {
+      "team_id": "tcu",
+      "team_name": "TCU",
+      "s_diff": -4,
+      "expected_s_curve": 38,
+      "actual_s_curve": 34
+    },
+    {
+      "team_id": "idaho",
+      "team_name": "Idaho",
+      "s_diff": -1,
+      "expected_s_curve": 61,
+      "actual_s_curve": 60
+    },
+    {
+      "team_id": "tennessee",
+      "team_name": "Tennessee",
+      "s_diff": 2,
+      "expected_s_curve": 19,
+      "actual_s_curve": 21
+    },
+    {
+      "team_id": "illinois",
+      "team_name": "Illinois",
+      "s_diff": -1,
+      "expected_s_curve": 11,
+      "actual_s_curve": 10
+    },
+    {
+      "team_id": "iowa",
+      "team_name": "Iowa",
+      "s_diff": 3,
+      "expected_s_curve": 33,
+      "actual_s_curve": 36
+    },
+    {
+      "team_id": "texas",
+      "team_name": "Texas",
+      "s_diff": 0,
+      "expected_s_curve": 42,
+      "actual_s_curve": 42
+    },
+    {
+      "team_id": "iowa_state",
+      "team_name": "Iowa State",
+      "s_diff": -1,
+      "expected_s_curve": 8,
+      "actual_s_curve": 7
+    },
+    {
+      "team_id": "texas_am",
+      "team_name": "Texas A&M",
+      "s_diff": 1,
+      "expected_s_curve": 39,
+      "actual_s_curve": 40
+    },
+    {
+      "team_id": "kansas",
+      "team_name": "Kansas",
+      "s_diff": -5,
+      "expected_s_curve": 20,
+      "actual_s_curve": 15
+    },
+    {
+      "team_id": "texas_tech",
+      "team_name": "Texas Tech",
+      "s_diff": 1,
+      "expected_s_curve": 18,
+      "actual_s_curve": 19
+    },
+    {
+      "team_id": "kennesaw_state",
+      "team_name": "Kennesaw State",
+      "s_diff": 0,
+      "expected_s_curve": 58,
+      "actual_s_curve": 58
+    },
+    {
+      "team_id": "troy",
+      "team_name": "Troy",
+      "s_diff": -2,
+      "expected_s_curve": 55,
+      "actual_s_curve": 53
+    },
+    {
+      "team_id": "kentucky",
+      "team_name": "Kentucky",
+      "s_diff": -2,
+      "expected_s_curve": 27,
+      "actual_s_curve": 25
+    },
+    {
+      "team_id": "ucf",
+      "team_name": "UCF",
+      "s_diff": -6,
+      "expected_s_curve": 44,
+      "actual_s_curve": 38
+    },
+    {
+      "team_id": "lehigh",
+      "team_name": "Lehigh",
+      "s_diff": 0,
+      "expected_s_curve": 67,
+      "actual_s_curve": 67
+    },
+    {
+      "team_id": "ucla",
+      "team_name": "UCLA",
+      "s_diff": 2,
+      "expected_s_curve": 26,
+      "actual_s_curve": 28
+    },
+    {
+      "team_id": "liu",
+      "team_name": "LIU",
+      "s_diff": -2,
+      "expected_s_curve": 66,
+      "actual_s_curve": 64
+    },
+    {
+      "team_id": "umbc",
+      "team_name": "UMBC",
+      "s_diff": 6,
+      "expected_s_curve": 60,
+      "actual_s_curve": 66
+    },
+    {
+      "team_id": "louisville",
+      "team_name": "Louisville",
+      "s_diff": 1,
+      "expected_s_curve": 22,
+      "actual_s_curve": 23
+    },
+    {
+      "team_id": "utah_state",
+      "team_name": "Utah State",
+      "s_diff": 4,
+      "expected_s_curve": 29,
+      "actual_s_curve": 33
+    },
+    {
+      "team_id": "mcneese",
+      "team_name": "McNeese",
+      "s_diff": 1,
+      "expected_s_curve": 46,
+      "actual_s_curve": 47
+    },
+    {
+      "team_id": "vanderbilt",
+      "team_name": "Vanderbilt",
+      "s_diff": 5,
+      "expected_s_curve": 12,
+      "actual_s_curve": 17
+    },
+    {
+      "team_id": "miami_fl",
+      "team_name": "Miami (FL)",
+      "s_diff": -3,
+      "expected_s_curve": 30,
+      "actual_s_curve": 27
+    },
+    {
+      "team_id": "vcu",
+      "team_name": "VCU",
+      "s_diff": 5,
+      "expected_s_curve": 40,
+      "actual_s_curve": 45
+    },
+    {
+      "team_id": "miami_oh",
+      "team_name": "Miami (OH)",
+      "s_diff": -4,
+      "expected_s_curve": 48,
+      "actual_s_curve": 44
+    },
+    {
+      "team_id": "villanova",
+      "team_name": "Villanova",
+      "s_diff": -1,
+      "expected_s_curve": 31,
+      "actual_s_curve": 30
+    },
+    {
+      "team_id": "michigan",
+      "team_name": "Michigan",
+      "s_diff": 1,
+      "expected_s_curve": 2,
+      "actual_s_curve": 3
+    },
+    {
+      "team_id": "virginia",
+      "team_name": "Virginia",
+      "s_diff": 3,
+      "expected_s_curve": 9,
+      "actual_s_curve": 12
+    },
+    {
+      "team_id": "michigan_state",
+      "team_name": "Michigan State",
+      "s_diff": -3,
+      "expected_s_curve": 12,
+      "actual_s_curve": 9
+    },
+    {
+      "team_id": "wisconsin",
+      "team_name": "Wisconsin",
+      "s_diff": -1,
+      "expected_s_curve": 21,
+      "actual_s_curve": 20
+    },
+    {
+      "team_id": "missouri",
+      "team_name": "Missouri",
+      "s_diff": -4,
+      "expected_s_curve": 43,
+      "actual_s_curve": 39
+    },
+    {
+      "team_id": "wright_state",
+      "team_name": "Wright State",
+      "s_diff": 0,
+      "expected_s_curve": 57,
+      "actual_s_curve": 57
+    }
+  ]
+}

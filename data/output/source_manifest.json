@@ -1,0 +1,73 @@
+{
+  "extraction_timestamp": "2026-03-18T03:23:08.496782+00:00",
+  "sources": [
+    {
+      "source_id": "pdf_tournament_guide",
+      "filename": "2026 NCAA Tournament Guide.pdf",
+      "type": "pdf",
+      "author": "Matt Eisenberg (@Matteise)",
+      "upstream": [
+        "Bart Torvik",
+        "KenPom",
+        "ESPN BPI",
+        "EvanMiya",
+        "NCAA NET",
+        "KPI",
+        "Strength of Record",
+        "VSIN/DraftKings"
+      ],
+      "pages_used": {
+        "bracket": [
+          3,
+          59
+        ],
+        "rankings": [
+          9,
+          10
+        ],
+        "team_pages": "62-200",
+        "schedule_lines": [
+          5,
+          6
+        ],
+        "s_curve": [
+          11
+        ],
+        "ats_records": [
+          54
+        ],
+        "road_splits": [
+          57,
+          58
+        ],
+        "stat_leaders": "12-17"
+      },
+      "pages_excluded": "18-53 (historical trends), 201-246 (conference standings)",
+      "status": "used"
+    },
+    {
+      "source_id": "entity_map",
+      "filename": "entity_map.json",
+      "type": "json",
+      "description": "Pre-built canonical team identity map with aliases and PDF page numbers",
+      "status": "used"
+    },
+    {
+      "source_id": "config",
+      "filename": "config.yaml",
+      "type": "yaml",
+      "description": "Pipeline configuration: tier weights, thresholds, validation rules",
+      "status": "used"
+    }
+  ],
+  "rejected_sources": [
+    {
+      "type": "web_api",
+      "reason": "Network egress restricted to package registries only"
+    },
+    {
+      "type": "historical_trends",
+      "reason": "Tier 4 / Excluded from decision-driving features (pages 18-53)"
+    }
+  ]
+}

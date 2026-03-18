@@ -1,0 +1,33 @@
+game_id,round,region,team1_seed,team1_canonical,team1_ncaa,team2_seed,team2_canonical,team2_ncaa,play_in_dependency,matchup_status,source_name,source_url
+R64_01,Round of 64,East,1,Duke,Duke,16,Siena,Siena,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_08,Round of 64,East,2,Connecticut,UConn,15,Furman,Furman,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_06,Round of 64,East,3,Michigan St.,Michigan St.,14,North Dakota St.,North Dakota St.,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_04,Round of 64,East,4,Kansas,Kansas,13,Cal Baptist,Cal Baptist,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_03,Round of 64,East,5,St. John's,St. John's,12,Northern Iowa,Northern Iowa,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_05,Round of 64,East,6,Louisville,Louisville,11,South Florida,South Florida,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_07,Round of 64,East,7,UCLA,UCLA,10,UCF,UCF,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_02,Round of 64,East,8,Ohio St.,Ohio St.,9,TCU,TCU,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_09,Round of 64,West,1,Arizona,Arizona,16,LIU,Long Island,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_16,Round of 64,West,2,Purdue,Purdue,15,Queens,Queens (N.C.),,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_14,Round of 64,West,3,Gonzaga,Gonzaga,14,Kennesaw St.,Kennesaw St.,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_12,Round of 64,West,4,Arkansas,Arkansas,13,Hawaii,Hawai'i,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_11,Round of 64,West,5,Wisconsin,Wisconsin,12,High Point,High Point,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_13,Round of 64,West,6,BYU,BYU,11,Texas/NC State winner,Texas/NC State winner,FF_W_11,pending_first_four,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_15,Round of 64,West,7,Miami FL,Miami (FL),10,Missouri,Missouri,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_10,Round of 64,West,8,Villanova,Villanova,9,Utah St.,Utah St.,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_17,Round of 64,South,1,Florida,Florida,16,Prairie View A&M/Lehigh winner,Prairie View A&M/Lehigh winner,FF_S_16,pending_first_four,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_24,Round of 64,South,2,Houston,Houston,15,Idaho,Idaho,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_22,Round of 64,South,3,Illinois,Illinois,14,Penn,Penn,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_20,Round of 64,South,4,Nebraska,Nebraska,13,Troy,Troy,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_19,Round of 64,South,5,Vanderbilt,Vanderbilt,12,McNeese St.,McNeese,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_21,Round of 64,South,6,North Carolina,North Carolina,11,VCU,VCU,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_23,Round of 64,South,7,Saint Mary's,Saint Mary's,10,Texas A&M,Texas A&M,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_18,Round of 64,South,8,Clemson,Clemson,9,Iowa,Iowa,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_25,Round of 64,Midwest,1,Michigan,Michigan,16,Howard,Howard,FF_MW_16,resolved_from_first_four,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_32,Round of 64,Midwest,2,Iowa St.,Iowa St.,15,Tennessee St.,Tennessee St.,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_30,Round of 64,Midwest,3,Virginia,Virginia,14,Wright St.,Wright St.,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_28,Round of 64,Midwest,4,Alabama,Alabama,13,Hofstra,Hofstra,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_27,Round of 64,Midwest,5,Texas Tech,Texas Tech,12,Akron,Akron,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_29,Round of 64,Midwest,6,Tennessee,Tennessee,11,Miami (OH)/SMU winner,Miami (OH)/SMU winner,FF_MW_11,pending_first_four,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_31,Round of 64,Midwest,7,Kentucky,Kentucky,10,Santa Clara,Santa Clara,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+R64_26,Round of 64,Midwest,8,Georgia,Georgia,9,Saint Louis,Saint Louis,,set,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket

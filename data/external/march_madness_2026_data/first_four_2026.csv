@@ -1,0 +1,5 @@
+first_four_game_id,game_date_2026,region_advancing_to,destination_seed,team1_canonical,team1_ncaa,team2_canonical,team2_ncaa,score_team1,score_team2,winner_canonical,winner_ncaa,status,winner_advances_to_canonical,winner_advances_to_ncaa,source_name,source_url
+FF_MW_16,2026-03-17,Midwest,16,UMBC,UMBC,Howard,Howard,83.0,86.0,Howard,Howard,final,Michigan,Michigan,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+FF_W_11,2026-03-18,West,11,Texas,Texas,NC State,NC State,,,,,scheduled_or_in_progress_at_snapshot,BYU,BYU,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+FF_S_16,2026-03-18,South,16,Prairie View A&M,Prairie View A&M,Lehigh,Lehigh,,,,,scheduled_or_in_progress_at_snapshot,Florida,Florida,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket
+FF_MW_11,2026-03-18,Midwest,11,Miami OH,Miami (OH),SMU,SMU,,,,,scheduled_or_in_progress_at_snapshot,Tennessee,Tennessee,NCAA live bracket,https://www.ncaa.com/march-madness-live/bracket

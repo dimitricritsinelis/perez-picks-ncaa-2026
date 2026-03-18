@@ -1,0 +1,18 @@
+file_name,file_type,row_count,size_bytes,description
+README.md,md,,2804,Bundle overview and caveats.
+data_dictionary_2026.csv,csv,260.0,22588,Column-level dictionary.
+draftkings_futures_partial_2026.csv,csv,68.0,20966,68-team futures scaffold with partial exact DraftKings values.
+espn_bpi_top50_partial_2026.csv,csv,50.0,7089,Visible ESPN BPI top-50 snapshot; top-30 metrics captured.
+espn_bpi_tournament_partial_2026.csv,csv,68.0,12810,Tournament-team subset of ESPN BPI partial capture.
+file_manifest_2026.csv,csv,16.0,1607,File-level manifest.
+first_four_2026.csv,csv,4.0,987,Four First Four games with result/status metadata.
+injury_news_tournament_snapshot_partial_2026.csv,csv,8.0,2903,Partial notable-player injury/availability snapshot.
+kenpom_tournament_placeholder_2026.csv,csv,68.0,15832,Join-ready blank scaffold for KenPom metrics.
+ratings_consensus_partial_2026.csv,csv,68.0,14792,Tournament-team join of Torvik plus partial ESPN BPI.
+round1_lines_snapshot_partial_2026.csv,csv,36.0,9732,Structured opening-game odds snapshot with exact First Four values.
+round_of_64_matchups_current_2026.csv,csv,32.0,4730,Current Round of 64 matchup structure with Howard resolved into Michigan's slot.
+source_pull_status_2026.csv,csv,8.0,3189,Source-level completeness notes.
+team_name_crosswalk_2026.csv,csv,68.0,3749,Cross-source name normalization table.
+torvik_team_ratings_all_d1_2026_raw.csv,csv,365.0,213979,Raw Bart Torvik 2026 D-I team results CSV.
+torvik_team_ratings_tournament_2026.csv,csv,68.0,20830,Tournament-team subset of Torvik ratings.
+tournament_field_2026.csv,csv,68.0,10152,All 68 tournament teams with bracket metadata and opening opponent.

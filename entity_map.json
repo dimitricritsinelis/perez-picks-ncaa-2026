@@ -1,0 +1,1128 @@
+{
+  "_meta": {
+    "description": "Canonical team identity map for 2026 NCAA Tournament. 68 teams (64 slots + 4 First Four games = 8 play-in teams). All joins must go through team_id.",
+    "regions": [
+      "East",
+      "West",
+      "South",
+      "Midwest"
+    ],
+    "first_four_games": [
+      {
+        "slot": "Midwest_16",
+        "teams": [
+          "umbc",
+          "howard"
+        ],
+        "seed": 16
+      },
+      {
+        "slot": "South_16",
+        "teams": [
+          "prairie_view",
+          "lehigh"
+        ],
+        "seed": 16
+      },
+      {
+        "slot": "West_11",
+        "teams": [
+          "nc_state",
+          "texas"
+        ],
+        "seed": 11
+      },
+      {
+        "slot": "Midwest_11",
+        "teams": [
+          "miami_oh",
+          "smu"
+        ],
+        "seed": 11
+      }
+    ]
+  },
+  "teams": [
+    {
+      "team_id": "duke",
+      "team_name": "Duke",
+      "full_name": "Duke Blue Devils",
+      "conference": "ACC",
+      "seed": 1,
+      "region": "East",
+      "play_in_flag": false,
+      "pdf_summary_page": 62,
+      "pdf_gamelog_page": 63,
+      "aliases": [
+        "Duke",
+        "Duke Blue Devils"
+      ]
+    },
+    {
+      "team_id": "siena",
+      "team_name": "Siena",
+      "full_name": "Siena Saints",
+      "conference": "MAAC",
+      "seed": 16,
+      "region": "East",
+      "play_in_flag": false,
+      "pdf_summary_page": 64,
+      "pdf_gamelog_page": 65,
+      "aliases": [
+        "Siena"
+      ]
+    },
+    {
+      "team_id": "ohio_state",
+      "team_name": "Ohio State",
+      "full_name": "Ohio State Buckeyes",
+      "conference": "Big Ten",
+      "seed": 8,
+      "region": "East",
+      "play_in_flag": false,
+      "pdf_summary_page": 66,
+      "pdf_gamelog_page": 67,
+      "aliases": [
+        "Ohio St.",
+        "Ohio State",
+        "OSU",
+        "Ohio State Buckeyes"
+      ]
+    },
+    {
+      "team_id": "tcu",
+      "team_name": "TCU",
+      "full_name": "TCU Horned Frogs",
+      "conference": "Big 12",
+      "seed": 9,
+      "region": "East",
+      "play_in_flag": false,
+      "pdf_summary_page": 68,
+      "pdf_gamelog_page": 69,
+      "aliases": [
+        "TCU",
+        "TCU Horned Frogs"
+      ]
+    },
+    {
+      "team_id": "st_johns",
+      "team_name": "St. John's",
+      "full_name": "St. John's Red Storm",
+      "conference": "Big East",
+      "seed": 5,
+      "region": "East",
+      "play_in_flag": false,
+      "pdf_summary_page": 70,
+      "pdf_gamelog_page": 71,
+      "aliases": [
+        "St. John's",
+        "Saint John's",
+        "SJU",
+        "St. John's Red Storm"
+      ]
+    },
+    {
+      "team_id": "northern_iowa",
+      "team_name": "Northern Iowa",
+      "full_name": "Northern Iowa Panthers",
+      "conference": "MVC",
+      "seed": 12,
+      "region": "East",
+      "play_in_flag": false,
+      "pdf_summary_page": 72,
+      "pdf_gamelog_page": 73,
+      "aliases": [
+        "Northern Iowa",
+        "UNI",
+        "N. Iowa"
+      ]
+    },
+    {
+      "team_id": "kansas",
+      "team_name": "Kansas",
+      "full_name": "Kansas Jayhawks",
+      "conference": "Big 12",
+      "seed": 4,
+      "region": "East",
+      "play_in_flag": false,
+      "pdf_summary_page": 74,
+      "pdf_gamelog_page": 75,
+      "aliases": [
+        "Kansas",
+        "KU",
+        "Kansas Jayhawks"
+      ]
+    },
+    {
+      "team_id": "cal_baptist",
+      "team_name": "Cal Baptist",
+      "full_name": "Cal Baptist Lancers",
+      "conference": "WAC",
+      "seed": 13,
+      "region": "East",
+      "play_in_flag": false,
+      "pdf_summary_page": 76,
+      "pdf_gamelog_page": 77,
+      "aliases": [
+        "Cal Baptist",
+        "CBU",
+        "California Baptist"
+      ]
+    },
+    {
+      "team_id": "louisville",
+      "team_name": "Louisville",
+      "full_name": "Louisville Cardinals",
+      "conference": "ACC",
+      "seed": 6,
+      "region": "East",
+      "play_in_flag": false,
+      "pdf_summary_page": 78,
+      "pdf_gamelog_page": 79,
+      "aliases": [
+        "Louisville",
+        "Lousville",
+        "Louisville Cardinals"
+      ]
+    },
+    {
+      "team_id": "south_florida",
+      "team_name": "South Florida",
+      "full_name": "South Florida Bulls",
+      "conference": "American",
+      "seed": 11,
+      "region": "East",
+      "play_in_flag": false,
+      "pdf_summary_page": 80,
+      "pdf_gamelog_page": 81,
+      "aliases": [
+        "South Florida",
+        "USF",
+        "S. Florida"
+      ]
+    },
+    {
+      "team_id": "michigan_state",
+      "team_name": "Michigan State",
+      "full_name": "Michigan State Spartans",
+      "conference": "Big Ten",
+      "seed": 3,
+      "region": "East",
+      "play_in_flag": false,
+      "pdf_summary_page": 82,
+      "pdf_gamelog_page": 83,
+      "aliases": [
+        "Michigan State",
+        "Michigan St.",
+        "MSU",
+        "Mich. St.",
+        "Michigan State Spartans"
+      ]
+    },
+    {
+      "team_id": "north_dakota_state",
+      "team_name": "North Dakota St.",
+      "full_name": "North Dakota State Bison",
+      "conference": "Summit",
+      "seed": 14,
+      "region": "East",
+      "play_in_flag": false,
+      "pdf_summary_page": 84,
+      "pdf_gamelog_page": 85,
+      "aliases": [
+        "North Dakota St.",
+        "N. Dakota St.",
+        "NDSU",
+        "North Dakota State"
+      ]
+    },
+    {
+      "team_id": "ucla",
+      "team_name": "UCLA",
+      "full_name": "UCLA Bruins",
+      "conference": "Big Ten",
+      "seed": 7,
+      "region": "East",
+      "play_in_flag": false,
+      "pdf_summary_page": 86,
+      "pdf_gamelog_page": 87,
+      "aliases": [
+        "UCLA",
+        "UCLA Bruins"
+      ]
+    },
+    {
+      "team_id": "ucf",
+      "team_name": "UCF",
+      "full_name": "UCF Knights",
+      "conference": "Big 12",
+      "seed": 10,
+      "region": "East",
+      "play_in_flag": false,
+      "pdf_summary_page": 88,
+      "pdf_gamelog_page": 89,
+      "aliases": [
+        "UCF"
+      ]
+    },
+    {
+      "team_id": "uconn",
+      "team_name": "UConn",
+      "full_name": "Connecticut Huskies",
+      "conference": "Big East",
+      "seed": 2,
+      "region": "East",
+      "play_in_flag": false,
+      "pdf_summary_page": 90,
+      "pdf_gamelog_page": 91,
+      "aliases": [
+        "UConn",
+        "Connecticut",
+        "Conn.",
+        "UConn Huskies"
+      ]
+    },
+    {
+      "team_id": "furman",
+      "team_name": "Furman",
+      "full_name": "Furman Paladins",
+      "conference": "SoCon",
+      "seed": 15,
+      "region": "East",
+      "play_in_flag": false,
+      "pdf_summary_page": 92,
+      "pdf_gamelog_page": 93,
+      "aliases": [
+        "Furman"
+      ]
+    },
+    {
+      "team_id": "arizona",
+      "team_name": "Arizona",
+      "full_name": "Arizona Wildcats",
+      "conference": "Big 12",
+      "seed": 1,
+      "region": "West",
+      "play_in_flag": false,
+      "pdf_summary_page": 95,
+      "pdf_gamelog_page": 96,
+      "aliases": [
+        "Arizona",
+        "Zona",
+        "Arizona Wildcats"
+      ]
+    },
+    {
+      "team_id": "liu",
+      "team_name": "LIU",
+      "full_name": "LIU Sharks",
+      "conference": "NEC",
+      "seed": 16,
+      "region": "West",
+      "play_in_flag": false,
+      "pdf_summary_page": 97,
+      "pdf_gamelog_page": 98,
+      "aliases": [
+        "LIU",
+        "Long Island",
+        "Long Island University"
+      ]
+    },
+    {
+      "team_id": "villanova",
+      "team_name": "Villanova",
+      "full_name": "Villanova Wildcats",
+      "conference": "Big East",
+      "seed": 8,
+      "region": "West",
+      "play_in_flag": false,
+      "pdf_summary_page": 99,
+      "pdf_gamelog_page": 100,
+      "aliases": [
+        "Villanova",
+        "Nova",
+        "Villanova Wildcats"
+      ]
+    },
+    {
+      "team_id": "utah_state",
+      "team_name": "Utah State",
+      "full_name": "Utah State Aggies",
+      "conference": "MWC",
+      "seed": 9,
+      "region": "West",
+      "play_in_flag": false,
+      "pdf_summary_page": 101,
+      "pdf_gamelog_page": 102,
+      "aliases": [
+        "Utah State",
+        "Utah St.",
+        "Utah State Aggies"
+      ]
+    },
+    {
+      "team_id": "wisconsin",
+      "team_name": "Wisconsin",
+      "full_name": "Wisconsin Badgers",
+      "conference": "Big Ten",
+      "seed": 5,
+      "region": "West",
+      "play_in_flag": false,
+      "pdf_summary_page": 103,
+      "pdf_gamelog_page": 104,
+      "aliases": [
+        "Wisconsin",
+        "Wisc.",
+        "Wisconsin Badgers"
+      ]
+    },
+    {
+      "team_id": "high_point",
+      "team_name": "High Point",
+      "full_name": "High Point Panthers",
+      "conference": "Big South",
+      "seed": 12,
+      "region": "West",
+      "play_in_flag": false,
+      "pdf_summary_page": 105,
+      "pdf_gamelog_page": 106,
+      "aliases": [
+        "High Point"
+      ]
+    },
+    {
+      "team_id": "arkansas",
+      "team_name": "Arkansas",
+      "full_name": "Arkansas Razorbacks",
+      "conference": "SEC",
+      "seed": 4,
+      "region": "West",
+      "play_in_flag": false,
+      "pdf_summary_page": 107,
+      "pdf_gamelog_page": 108,
+      "aliases": [
+        "Arkansas",
+        "Ark.",
+        "Arkansas Razorbacks"
+      ]
+    },
+    {
+      "team_id": "hawaii",
+      "team_name": "Hawai'i",
+      "full_name": "Hawaii Rainbow Warriors",
+      "conference": "Big West",
+      "seed": 13,
+      "region": "West",
+      "play_in_flag": false,
+      "pdf_summary_page": 109,
+      "pdf_gamelog_page": 110,
+      "aliases": [
+        "Hawaii",
+        "Hawai'i",
+        "Hawai`i"
+      ]
+    },
+    {
+      "team_id": "byu",
+      "team_name": "BYU",
+      "full_name": "BYU Cougars",
+      "conference": "Big 12",
+      "seed": 6,
+      "region": "West",
+      "play_in_flag": false,
+      "pdf_summary_page": 111,
+      "pdf_gamelog_page": 112,
+      "aliases": [
+        "BYU",
+        "Brigham Young",
+        "BYU Cougars"
+      ]
+    },
+    {
+      "team_id": "nc_state",
+      "team_name": "NC State",
+      "full_name": "N.C. State Wolfpack",
+      "conference": "ACC",
+      "seed": 11,
+      "region": "West",
+      "play_in_flag": true,
+      "play_in_opponent": "texas",
+      "play_in_group": "West_11",
+      "pdf_summary_page": 113,
+      "pdf_gamelog_page": 114,
+      "aliases": [
+        "NC State",
+        "N.C. State",
+        "North Carolina State",
+        "NC St.",
+        "NC State Wolfpack"
+      ]
+    },
+    {
+      "team_id": "texas",
+      "team_name": "Texas",
+      "full_name": "Texas Longhorns",
+      "conference": "SEC",
+      "seed": 11,
+      "region": "West",
+      "play_in_flag": true,
+      "play_in_opponent": "nc_state",
+      "play_in_group": "West_11",
+      "pdf_summary_page": 115,
+      "pdf_gamelog_page": 116,
+      "aliases": [
+        "Texas",
+        "Texas Longhorns"
+      ]
+    },
+    {
+      "team_id": "gonzaga",
+      "team_name": "Gonzaga",
+      "full_name": "Gonzaga Bulldogs",
+      "conference": "WCC",
+      "seed": 3,
+      "region": "West",
+      "play_in_flag": false,
+      "pdf_summary_page": 117,
+      "pdf_gamelog_page": 118,
+      "aliases": [
+        "Gonzaga",
+        "GOnzaga",
+        "Zags",
+        "Gonzaga Bulldogs"
+      ]
+    },
+    {
+      "team_id": "kennesaw_state",
+      "team_name": "Kennesaw State",
+      "full_name": "Kennesaw State Owls",
+      "conference": "CUSA",
+      "seed": 14,
+      "region": "West",
+      "play_in_flag": false,
+      "pdf_summary_page": 119,
+      "pdf_gamelog_page": 120,
+      "aliases": [
+        "Kennesaw State",
+        "Kennesaw St.",
+        "KSU"
+      ]
+    },
+    {
+      "team_id": "miami_fl",
+      "team_name": "Miami (FL)",
+      "full_name": "Miami (FL) Hurricanes",
+      "conference": "ACC",
+      "seed": 7,
+      "region": "West",
+      "play_in_flag": false,
+      "pdf_summary_page": 121,
+      "pdf_gamelog_page": 122,
+      "aliases": [
+        "Miami (FL)",
+        "Miami",
+        "Miami FL",
+        "Miami Hurricanes"
+      ]
+    },
+    {
+      "team_id": "missouri",
+      "team_name": "Missouri",
+      "full_name": "Missouri Tigers",
+      "conference": "SEC",
+      "seed": 10,
+      "region": "West",
+      "play_in_flag": false,
+      "pdf_summary_page": 123,
+      "pdf_gamelog_page": 124,
+      "aliases": [
+        "Missouri",
+        "Mizzou",
+        "Missouri Tigers"
+      ]
+    },
+    {
+      "team_id": "purdue",
+      "team_name": "Purdue",
+      "full_name": "Purdue Boilermakers",
+      "conference": "Big Ten",
+      "seed": 2,
+      "region": "West",
+      "play_in_flag": false,
+      "pdf_summary_page": 125,
+      "pdf_gamelog_page": 126,
+      "aliases": [
+        "Purdue",
+        "Purdue Boilermakers"
+      ]
+    },
+    {
+      "team_id": "queens",
+      "team_name": "Queens",
+      "full_name": "Queens Royals",
+      "conference": "ASUN",
+      "seed": 15,
+      "region": "West",
+      "play_in_flag": false,
+      "pdf_summary_page": 127,
+      "pdf_gamelog_page": 128,
+      "aliases": [
+        "Queens"
+      ]
+    },
+    {
+      "team_id": "michigan",
+      "team_name": "Michigan",
+      "full_name": "Michigan Wolverines",
+      "conference": "Big Ten",
+      "seed": 1,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "pdf_summary_page": 130,
+      "pdf_gamelog_page": 131,
+      "aliases": [
+        "Michigan",
+        "Mich.",
+        "Michigan Wolverines"
+      ]
+    },
+    {
+      "team_id": "howard",
+      "team_name": "Howard",
+      "full_name": "Howard Bison",
+      "conference": "MEAC",
+      "seed": 16,
+      "region": "Midwest",
+      "play_in_flag": true,
+      "play_in_opponent": "umbc",
+      "play_in_group": "Midwest_16",
+      "pdf_summary_page": 132,
+      "pdf_gamelog_page": 133,
+      "aliases": [
+        "Howard"
+      ]
+    },
+    {
+      "team_id": "umbc",
+      "team_name": "UMBC",
+      "full_name": "UMBC Retrievers",
+      "conference": "America East",
+      "seed": 16,
+      "region": "Midwest",
+      "play_in_flag": true,
+      "play_in_opponent": "howard",
+      "play_in_group": "Midwest_16",
+      "pdf_summary_page": 134,
+      "pdf_gamelog_page": 135,
+      "aliases": [
+        "UMBC"
+      ]
+    },
+    {
+      "team_id": "georgia",
+      "team_name": "Georgia",
+      "full_name": "Georgia Bulldogs",
+      "conference": "SEC",
+      "seed": 8,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "pdf_summary_page": 136,
+      "pdf_gamelog_page": 137,
+      "aliases": [
+        "Georgia",
+        "UGA",
+        "Georgia Bulldogs"
+      ]
+    },
+    {
+      "team_id": "saint_louis",
+      "team_name": "Saint Louis",
+      "full_name": "Saint Louis Billikens",
+      "conference": "A10",
+      "seed": 9,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "pdf_summary_page": 138,
+      "pdf_gamelog_page": 139,
+      "aliases": [
+        "Saint Louis",
+        "St. Louis",
+        "SLU",
+        "Saint Louis Billikens"
+      ]
+    },
+    {
+      "team_id": "texas_tech",
+      "team_name": "Texas Tech",
+      "full_name": "Texas Tech Red Raiders",
+      "conference": "Big 12",
+      "seed": 5,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "pdf_summary_page": 140,
+      "pdf_gamelog_page": 141,
+      "aliases": [
+        "Texas Tech",
+        "TTU",
+        "Texas Tech Red Raiders"
+      ]
+    },
+    {
+      "team_id": "akron",
+      "team_name": "Akron",
+      "full_name": "Akron Zips",
+      "conference": "MAC",
+      "seed": 12,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "pdf_summary_page": 142,
+      "pdf_gamelog_page": 143,
+      "aliases": [
+        "Akron"
+      ]
+    },
+    {
+      "team_id": "alabama",
+      "team_name": "Alabama",
+      "full_name": "Alabama Crimson Tide",
+      "conference": "SEC",
+      "seed": 4,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "pdf_summary_page": 144,
+      "pdf_gamelog_page": 145,
+      "aliases": [
+        "Alabama",
+        "Bama",
+        "Alabama Crimson Tide"
+      ]
+    },
+    {
+      "team_id": "hofstra",
+      "team_name": "Hofstra",
+      "full_name": "Hofstra Pride",
+      "conference": "CAA",
+      "seed": 13,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "pdf_summary_page": 146,
+      "pdf_gamelog_page": 147,
+      "aliases": [
+        "Hofstra"
+      ]
+    },
+    {
+      "team_id": "tennessee",
+      "team_name": "Tennessee",
+      "full_name": "Tennessee Volunteers",
+      "conference": "SEC",
+      "seed": 6,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "pdf_summary_page": 148,
+      "pdf_gamelog_page": 149,
+      "aliases": [
+        "Tennessee",
+        "Tenn.",
+        "Tennessee Volunteers"
+      ]
+    },
+    {
+      "team_id": "miami_oh",
+      "team_name": "Miami (OH)",
+      "full_name": "Miami (OH) RedHawks",
+      "conference": "MAC",
+      "seed": 11,
+      "region": "Midwest",
+      "play_in_flag": true,
+      "play_in_opponent": "smu",
+      "play_in_group": "Midwest_11",
+      "pdf_summary_page": 150,
+      "pdf_gamelog_page": 151,
+      "aliases": [
+        "Miami (OH)",
+        "Miami Ohio",
+        "Miami OH"
+      ]
+    },
+    {
+      "team_id": "smu",
+      "team_name": "SMU",
+      "full_name": "SMU Mustangs",
+      "conference": "ACC",
+      "seed": 11,
+      "region": "Midwest",
+      "play_in_flag": true,
+      "play_in_opponent": "miami_oh",
+      "play_in_group": "Midwest_11",
+      "pdf_summary_page": 152,
+      "pdf_gamelog_page": 153,
+      "aliases": [
+        "SMU",
+        "SMU Mustangs"
+      ]
+    },
+    {
+      "team_id": "virginia",
+      "team_name": "Virginia",
+      "full_name": "Virginia Cavaliers",
+      "conference": "ACC",
+      "seed": 3,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "pdf_summary_page": 154,
+      "pdf_gamelog_page": 155,
+      "aliases": [
+        "Virginia",
+        "UVA",
+        "Virginia Cavaliers"
+      ]
+    },
+    {
+      "team_id": "wright_state",
+      "team_name": "Wright State",
+      "full_name": "Wright State Raiders",
+      "conference": "Horizon",
+      "seed": 14,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "pdf_summary_page": 156,
+      "pdf_gamelog_page": 157,
+      "aliases": [
+        "Wright State",
+        "Wright St."
+      ]
+    },
+    {
+      "team_id": "kentucky",
+      "team_name": "Kentucky",
+      "full_name": "Kentucky Wildcats",
+      "conference": "SEC",
+      "seed": 7,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "pdf_summary_page": 158,
+      "pdf_gamelog_page": 159,
+      "aliases": [
+        "Kentucky",
+        "UK",
+        "Kentucky Wildcats"
+      ]
+    },
+    {
+      "team_id": "santa_clara",
+      "team_name": "Santa Clara",
+      "full_name": "Santa Clara Broncos",
+      "conference": "WCC",
+      "seed": 10,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "pdf_summary_page": 160,
+      "pdf_gamelog_page": 161,
+      "aliases": [
+        "Santa Clara",
+        "Santa Clara Broncos"
+      ]
+    },
+    {
+      "team_id": "iowa_state",
+      "team_name": "Iowa State",
+      "full_name": "Iowa State Cyclones",
+      "conference": "Big 12",
+      "seed": 2,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "pdf_summary_page": 162,
+      "pdf_gamelog_page": 163,
+      "aliases": [
+        "Iowa State",
+        "Iowa St.",
+        "ISU",
+        "Iowa State Cyclones"
+      ]
+    },
+    {
+      "team_id": "tennessee_state",
+      "team_name": "Tennessee State",
+      "full_name": "Tennessee State Tigers",
+      "conference": "OVC",
+      "seed": 15,
+      "region": "Midwest",
+      "play_in_flag": false,
+      "pdf_summary_page": 164,
+      "pdf_gamelog_page": 165,
+      "aliases": [
+        "Tennessee State",
+        "Tennessee St.",
+        "Tennesse St.",
+        "TSU"
+      ]
+    },
+    {
+      "team_id": "florida",
+      "team_name": "Florida",
+      "full_name": "Florida Gators",
+      "conference": "SEC",
+      "seed": 1,
+      "region": "South",
+      "play_in_flag": false,
+      "pdf_summary_page": 167,
+      "pdf_gamelog_page": 168,
+      "aliases": [
+        "Florida",
+        "UF",
+        "Florida Gators"
+      ]
+    },
+    {
+      "team_id": "lehigh",
+      "team_name": "Lehigh",
+      "full_name": "Lehigh Mountain Hawks",
+      "conference": "Patriot",
+      "seed": 16,
+      "region": "South",
+      "play_in_flag": true,
+      "play_in_opponent": "prairie_view",
+      "play_in_group": "South_16",
+      "pdf_summary_page": 169,
+      "pdf_gamelog_page": 170,
+      "aliases": [
+        "Lehigh"
+      ]
+    },
+    {
+      "team_id": "prairie_view",
+      "team_name": "Prairie View A&M",
+      "full_name": "Prairie View A&M Panthers",
+      "conference": "SWAC",
+      "seed": 16,
+      "region": "South",
+      "play_in_flag": true,
+      "play_in_opponent": "lehigh",
+      "play_in_group": "South_16",
+      "pdf_summary_page": 171,
+      "pdf_gamelog_page": 172,
+      "aliases": [
+        "Prairie View A&M",
+        "Prairie View",
+        "PVAMU"
+      ]
+    },
+    {
+      "team_id": "clemson",
+      "team_name": "Clemson",
+      "full_name": "Clemson Tigers",
+      "conference": "ACC",
+      "seed": 8,
+      "region": "South",
+      "play_in_flag": false,
+      "pdf_summary_page": 173,
+      "pdf_gamelog_page": 174,
+      "aliases": [
+        "Clemson",
+        "Clemson Tigers"
+      ]
+    },
+    {
+      "team_id": "iowa",
+      "team_name": "Iowa",
+      "full_name": "Iowa Hawkeyes",
+      "conference": "Big Ten",
+      "seed": 9,
+      "region": "South",
+      "play_in_flag": false,
+      "pdf_summary_page": 175,
+      "pdf_gamelog_page": 176,
+      "aliases": [
+        "Iowa",
+        "Iowa Hawkeyes"
+      ]
+    },
+    {
+      "team_id": "vanderbilt",
+      "team_name": "Vanderbilt",
+      "full_name": "Vanderbilt Commodores",
+      "conference": "SEC",
+      "seed": 5,
+      "region": "South",
+      "play_in_flag": false,
+      "pdf_summary_page": 177,
+      "pdf_gamelog_page": 178,
+      "aliases": [
+        "Vanderbilt",
+        "Vandy",
+        "Vanderbilt Commodores"
+      ]
+    },
+    {
+      "team_id": "mcneese",
+      "team_name": "McNeese",
+      "full_name": "McNeese Cowboys",
+      "conference": "Southland",
+      "seed": 12,
+      "region": "South",
+      "play_in_flag": false,
+      "pdf_summary_page": 179,
+      "pdf_gamelog_page": 180,
+      "aliases": [
+        "McNeese",
+        "McNeese St."
+      ]
+    },
+    {
+      "team_id": "nebraska",
+      "team_name": "Nebraska",
+      "full_name": "Nebraska Cornhuskers",
+      "conference": "Big Ten",
+      "seed": 4,
+      "region": "South",
+      "play_in_flag": false,
+      "pdf_summary_page": 181,
+      "pdf_gamelog_page": 182,
+      "aliases": [
+        "Nebraska",
+        "Nebraska Cornhuskers"
+      ]
+    },
+    {
+      "team_id": "troy",
+      "team_name": "Troy",
+      "full_name": "Troy Trojans",
+      "conference": "Sun Belt",
+      "seed": 13,
+      "region": "South",
+      "play_in_flag": false,
+      "pdf_summary_page": 183,
+      "pdf_gamelog_page": 184,
+      "aliases": [
+        "Troy"
+      ]
+    },
+    {
+      "team_id": "north_carolina",
+      "team_name": "North Carolina",
+      "full_name": "North Carolina Tar Heels",
+      "conference": "ACC",
+      "seed": 6,
+      "region": "South",
+      "play_in_flag": false,
+      "pdf_summary_page": 185,
+      "pdf_gamelog_page": 186,
+      "aliases": [
+        "North Carolina",
+        "UNC",
+        "N. Carolina",
+        "North Carolina Tar Heels"
+      ]
+    },
+    {
+      "team_id": "vcu",
+      "team_name": "VCU",
+      "full_name": "VCU Rams",
+      "conference": "A10",
+      "seed": 11,
+      "region": "South",
+      "play_in_flag": false,
+      "pdf_summary_page": 187,
+      "pdf_gamelog_page": 188,
+      "aliases": [
+        "VCU",
+        "VCU Rams"
+      ]
+    },
+    {
+      "team_id": "illinois",
+      "team_name": "Illinois",
+      "full_name": "Illinois Fighting Illini",
+      "conference": "Big Ten",
+      "seed": 3,
+      "region": "South",
+      "play_in_flag": false,
+      "pdf_summary_page": 189,
+      "pdf_gamelog_page": 190,
+      "aliases": [
+        "Illinois",
+        "Illinois Fighting Illini"
+      ]
+    },
+    {
+      "team_id": "penn",
+      "team_name": "Penn",
+      "full_name": "Penn Quakers",
+      "conference": "Ivy",
+      "seed": 14,
+      "region": "South",
+      "play_in_flag": false,
+      "pdf_summary_page": 191,
+      "pdf_gamelog_page": 192,
+      "aliases": [
+        "Penn",
+        "Pennsylvania"
+      ]
+    },
+    {
+      "team_id": "saint_marys",
+      "team_name": "Saint Mary's",
+      "full_name": "Saint Mary's Gaels",
+      "conference": "WCC",
+      "seed": 7,
+      "region": "South",
+      "play_in_flag": false,
+      "pdf_summary_page": 193,
+      "pdf_gamelog_page": 194,
+      "aliases": [
+        "Saint Mary's",
+        "St. Mary's",
+        "SMC",
+        "Saint Mary's Gaels"
+      ]
+    },
+    {
+      "team_id": "texas_am",
+      "team_name": "Texas A&M",
+      "full_name": "Texas A&M Aggies",
+      "conference": "SEC",
+      "seed": 10,
+      "region": "South",
+      "play_in_flag": false,
+      "pdf_summary_page": 195,
+      "pdf_gamelog_page": 196,
+      "aliases": [
+        "Texas A&M",
+        "Texas A&M",
+        "TAMU",
+        "Texas A&M Aggies"
+      ]
+    },
+    {
+      "team_id": "houston",
+      "team_name": "Houston",
+      "full_name": "Houston Cougars",
+      "conference": "Big 12",
+      "seed": 2,
+      "region": "South",
+      "play_in_flag": false,
+      "pdf_summary_page": 197,
+      "pdf_gamelog_page": 198,
+      "aliases": [
+        "Houston",
+        "UH",
+        "Houston Cougars"
+      ]
+    },
+    {
+      "team_id": "idaho",
+      "team_name": "Idaho",
+      "full_name": "Idaho Vandals",
+      "conference": "Big Sky",
+      "seed": 15,
+      "region": "South",
+      "play_in_flag": false,
+      "pdf_summary_page": 199,
+      "pdf_gamelog_page": 200,
+      "aliases": [
+        "Idaho"
+      ]
+    }
+  ]
+}

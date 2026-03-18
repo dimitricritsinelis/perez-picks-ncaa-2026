@@ -1,0 +1,51 @@
+bpi_rank,canonical_team,espn_bpi_team,espn_bpi_conf,record,espn_bpi,trend,off,def,ovr_wl,conf_wl,win_conf_pct,rem_sos_rank,metrics_available,source_name,source_url
+1,Duke,Duke Blue Devils,ACC,32-2,25.6,--,12.9,12.8,33.0-2.0,17.0-1.0,>99.9%,96th,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+2,Michigan,Michigan Wolverines,Big Ten,31-3,24.1,--,11.7,12.4,31.0-3.0,19.0-1.0,>99.9%,-,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+3,Arizona,Arizona Wildcats,Big 12,32-2,23.7,--,11.9,11.8,33.0-2.0,16.0-2.0,>99.9%,101st,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+4,Houston,Houston Cougars,Big 12,28-6,23.0,1,10.5,12.6,29.0-6.0,14.0-4.0,<0.1%,92nd,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+5,Florida,Florida Gators,SEC,26-7,22.3,1,10.9,11.4,26.0-7.0,16.0-2.0,>99.9%,-,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+6,Iowa St.,Iowa State Cyclones,Big 12,27-7,21.5,1,10.1,11.4,28.0-7.0,12.0-6.0,<0.1%,100th,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+7,Illinois,Illinois Fighting Illini,Big Ten,24-8,21.0,1,13.1,7.9,25.0-8.0,15.0-5.0,<0.1%,89th,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+8,Gonzaga,Gonzaga Bulldogs,WCC,30-3,20.6,--,9.6,11.0,31.0-3.0,16.0-2.0,>99.9%,75th,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+9,Purdue,Purdue Boilermakers,Big Ten,27-8,20.6,--,13.8,6.8,28.0-8.0,13.0-7.0,<0.1%,97th,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+10,Connecticut,UConn Huskies,Big East,29-5,19.4,--,9.1,10.3,30.0-5.0,17.0-3.0,<0.1%,87th,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+11,Louisville,Louisville Cardinals,ACC,23-10,19.1,--,10.4,8.7,23.8-10.2,11.0-7.0,<0.1%,50th,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+12,Tennessee,Tennessee Volunteers,SEC,22-11,18.9,--,8.7,10.2,22.0-11.0,11.0-7.0,<0.1%,-,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+13,Michigan St.,Michigan State Spartans,Big Ten,25-7,18.4,--,8.0,10.4,25.9-7.1,15.0-5.0,<0.1%,76th,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+14,Vanderbilt,Vanderbilt Commodores,SEC,26-8,18.2,1,11.1,7.1,26.8-8.2,11.0-7.0,<0.1%,55th,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+15,Alabama,Alabama Crimson Tide,SEC,23-9,17.9,1,12.3,5.5,23.9-9.1,13.0-5.0,<0.1%,71st,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+16,St. John's,St. John's Red Storm,Big East,28-6,17.8,--,7.3,10.5,28.9-6.2,18.0-2.0,>99.9%,63rd,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+17,Arkansas,Arkansas Razorbacks,SEC,26-8,17.0,3,11.1,5.9,26.9-8.1,13.0-5.0,<0.1%,74th,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+18,Nebraska,Nebraska Cornhuskers,Big Ten,26-6,16.9,1,6.1,10.9,26.9-6.1,15.0-5.0,<0.1%,77th,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+19,BYU,BYU Cougars,Big 12,23-11,16.8,3,10.9,5.8,23.0-11.0,9.0-9.0,<0.1%,-,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+20,Virginia,Virginia Cavaliers,ACC,29-5,16.7,3,8.5,8.2,29.9-5.1,15.0-3.0,<0.1%,80th,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+21,Texas Tech,Texas Tech Red Raiders,Big 12,22-10,16.6,3,10.0,6.6,22.8-10.2,12.0-6.0,<0.1%,62nd,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+22,Kansas,Kansas Jayhawks,Big 12,23-10,16.6,3,6.1,10.5,23.9-10.1,12.0-6.0,<0.1%,79th,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+23,Kentucky,Kentucky Wildcats,SEC,21-13,16.5,2,8.9,7.6,21.7-13.3,10.0-8.0,<0.1%,47th,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+24,Wisconsin,Wisconsin Badgers,Big Ten,24-10,15.8,--,10.0,5.7,24.8-10.2,14.0-6.0,<0.1%,57th,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+25,UCLA,UCLA Bruins,Big Ten,23-11,15.2,--,8.8,6.4,23.7-11.3,13.0-7.0,<0.1%,54th,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+26,Ohio St.,Ohio State Buckeyes,Big Ten,21-12,14.9,2,9.4,5.5,21.7-12.3,12.0-8.0,<0.1%,45th,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+27,Saint Mary's,Saint Mary's Gaels,WCC,27-5,14.8,1,6.0,8.8,27.5-5.5,16.0-2.0,>99.9%,28th,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+28,Auburn,Auburn Tigers,SEC,17-16,14.7,1,10.6,4.2,18.0-16.0,7.0-11.0,<0.1%,102nd,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+29,Clemson,Clemson Tigers,ACC,24-10,14.6,2,5.9,8.7,24.5-10.5,12.0-6.0,<0.1%,26th,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+30,North Carolina,North Carolina Tar Heels,ACC,24-8,14.5,--,7.7,6.8,24.6-8.4,12.0-6.0,<0.1%,43rd,True,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+31,Iowa,Iowa Hawkeyes,Big Ten,,,,,,,,,,False,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+32,Texas A&M,Texas A&M Aggies,SEC,,,,,,,,,,False,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+33,Georgia,Georgia Bulldogs,SEC,,,,,,,,,,False,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+34,Utah St.,Utah State Aggies,Mountain West,,,,,,,,,,False,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+35,Saint Louis,Saint Louis Billikens,A-10,,,,,,,,,,False,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+36,Villanova,Villanova Wildcats,Big East,,,,,,,,,,False,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+37,NC State,NC State Wolfpack,ACC,,,,,,,,,,False,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+38,Indiana,Indiana Hoosiers,Big Ten,,,,,,,,,,False,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+39,Texas,Texas Longhorns,SEC,,,,,,,,,,False,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+40,Miami FL,Miami Hurricanes,ACC,,,,,,,,,,False,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+41,Oklahoma,Oklahoma Sooners,SEC,,,,,,,,,,False,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+42,SMU,SMU Mustangs,ACC,,,,,,,,,,False,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+43,Cincinnati,Cincinnati Bearcats,Big 12,,,,,,,,,,False,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+44,Missouri,Missouri Tigers,SEC,,,,,,,,,,False,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+45,Baylor,Baylor Bears,Big 12,,,,,,,,,,False,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+46,VCU,VCU Rams,A-10,,,,,,,,,,False,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+47,West Virginia,West Virginia Mountaineers,Big 12,,,,,,,,,,False,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+48,TCU,TCU Horned Frogs,Big 12,,,,,,,,,,False,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+49,Santa Clara,Santa Clara Broncos,WCC,,,,,,,,,,False,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+50,Washington,Washington Huskies,Big Ten,,,,,,,,,,False,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi

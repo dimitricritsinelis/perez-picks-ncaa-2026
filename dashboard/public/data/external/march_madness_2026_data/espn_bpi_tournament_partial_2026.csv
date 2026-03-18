@@ -1,0 +1,69 @@
+canonical_team,team_name_ncaa,region,seed,entry_stage,is_play_in_team,play_in_game_id,bpi_rank,espn_bpi_team,espn_bpi_conf,record,espn_bpi,trend,off,def,ovr_wl,conf_wl,win_conf_pct,rem_sos_rank,metrics_available,coverage_status,source_name,source_url
+Duke,Duke,East,1,round_of_64,False,,1.0,Duke Blue Devils,ACC,32-2,25.6,--,12.9,12.8,33.0-2.0,17.0-1.0,>99.9%,96th,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Connecticut,UConn,East,2,round_of_64,False,,10.0,UConn Huskies,Big East,29-5,19.4,--,9.1,10.3,30.0-5.0,17.0-3.0,<0.1%,87th,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Michigan St.,Michigan St.,East,3,round_of_64,False,,13.0,Michigan State Spartans,Big Ten,25-7,18.4,--,8.0,10.4,25.9-7.1,15.0-5.0,<0.1%,76th,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Kansas,Kansas,East,4,round_of_64,False,,22.0,Kansas Jayhawks,Big 12,23-10,16.6,3,6.1,10.5,23.9-10.1,12.0-6.0,<0.1%,79th,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+St. John's,St. John's,East,5,round_of_64,False,,16.0,St. John's Red Storm,Big East,28-6,17.8,--,7.3,10.5,28.9-6.2,18.0-2.0,>99.9%,63rd,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Louisville,Louisville,East,6,round_of_64,False,,11.0,Louisville Cardinals,ACC,23-10,19.1,--,10.4,8.7,23.8-10.2,11.0-7.0,<0.1%,50th,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+UCLA,UCLA,East,7,round_of_64,False,,25.0,UCLA Bruins,Big Ten,23-11,15.2,--,8.8,6.4,23.7-11.3,13.0-7.0,<0.1%,54th,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Ohio St.,Ohio St.,East,8,round_of_64,False,,26.0,Ohio State Buckeyes,Big Ten,21-12,14.9,2,9.4,5.5,21.7-12.3,12.0-8.0,<0.1%,45th,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+TCU,TCU,East,9,round_of_64,False,,48.0,TCU Horned Frogs,Big 12,,,,,,,,,,False,top50_rank_only_name_visible,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+UCF,UCF,East,10,round_of_64,False,,,,,,,,,,,,,,,not_visible_in_top50_capture,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+South Florida,South Florida,East,11,round_of_64,False,,,,,,,,,,,,,,,not_visible_in_top50_capture,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Northern Iowa,Northern Iowa,East,12,round_of_64,False,,,,,,,,,,,,,,,not_visible_in_top50_capture,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Cal Baptist,Cal Baptist,East,13,round_of_64,False,,,,,,,,,,,,,,,not_visible_in_top50_capture,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+North Dakota St.,North Dakota St.,East,14,round_of_64,False,,,,,,,,,,,,,,,not_visible_in_top50_capture,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Furman,Furman,East,15,round_of_64,False,,,,,,,,,,,,,,,not_visible_in_top50_capture,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Siena,Siena,East,16,round_of_64,False,,,,,,,,,,,,,,,not_visible_in_top50_capture,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Arizona,Arizona,West,1,round_of_64,False,,3.0,Arizona Wildcats,Big 12,32-2,23.7,--,11.9,11.8,33.0-2.0,16.0-2.0,>99.9%,101st,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Purdue,Purdue,West,2,round_of_64,False,,9.0,Purdue Boilermakers,Big Ten,27-8,20.6,--,13.8,6.8,28.0-8.0,13.0-7.0,<0.1%,97th,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Gonzaga,Gonzaga,West,3,round_of_64,False,,8.0,Gonzaga Bulldogs,WCC,30-3,20.6,--,9.6,11.0,31.0-3.0,16.0-2.0,>99.9%,75th,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Arkansas,Arkansas,West,4,round_of_64,False,,17.0,Arkansas Razorbacks,SEC,26-8,17.0,3,11.1,5.9,26.9-8.1,13.0-5.0,<0.1%,74th,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Wisconsin,Wisconsin,West,5,round_of_64,False,,24.0,Wisconsin Badgers,Big Ten,24-10,15.8,--,10.0,5.7,24.8-10.2,14.0-6.0,<0.1%,57th,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+BYU,BYU,West,6,round_of_64,False,,19.0,BYU Cougars,Big 12,23-11,16.8,3,10.9,5.8,23.0-11.0,9.0-9.0,<0.1%,-,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Miami FL,Miami (FL),West,7,round_of_64,False,,40.0,Miami Hurricanes,ACC,,,,,,,,,,False,top50_rank_only_name_visible,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Villanova,Villanova,West,8,round_of_64,False,,36.0,Villanova Wildcats,Big East,,,,,,,,,,False,top50_rank_only_name_visible,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Utah St.,Utah St.,West,9,round_of_64,False,,34.0,Utah State Aggies,Mountain West,,,,,,,,,,False,top50_rank_only_name_visible,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Missouri,Missouri,West,10,round_of_64,False,,44.0,Missouri Tigers,SEC,,,,,,,,,,False,top50_rank_only_name_visible,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+NC State,NC State,West,11,first_four,True,FF_W_11,37.0,NC State Wolfpack,ACC,,,,,,,,,,False,top50_rank_only_name_visible,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Texas,Texas,West,11,first_four,True,FF_W_11,39.0,Texas Longhorns,SEC,,,,,,,,,,False,top50_rank_only_name_visible,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+High Point,High Point,West,12,round_of_64,False,,,,,,,,,,,,,,,not_visible_in_top50_capture,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Hawaii,Hawai'i,West,13,round_of_64,False,,,,,,,,,,,,,,,not_visible_in_top50_capture,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Kennesaw St.,Kennesaw St.,West,14,round_of_64,False,,,,,,,,,,,,,,,not_visible_in_top50_capture,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Queens,Queens (N.C.),West,15,round_of_64,False,,,,,,,,,,,,,,,not_visible_in_top50_capture,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+LIU,Long Island,West,16,round_of_64,False,,,,,,,,,,,,,,,not_visible_in_top50_capture,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Florida,Florida,South,1,round_of_64,False,,5.0,Florida Gators,SEC,26-7,22.3,1,10.9,11.4,26.0-7.0,16.0-2.0,>99.9%,-,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Houston,Houston,South,2,round_of_64,False,,4.0,Houston Cougars,Big 12,28-6,23.0,1,10.5,12.6,29.0-6.0,14.0-4.0,<0.1%,92nd,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Illinois,Illinois,South,3,round_of_64,False,,7.0,Illinois Fighting Illini,Big Ten,24-8,21.0,1,13.1,7.9,25.0-8.0,15.0-5.0,<0.1%,89th,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Nebraska,Nebraska,South,4,round_of_64,False,,18.0,Nebraska Cornhuskers,Big Ten,26-6,16.9,1,6.1,10.9,26.9-6.1,15.0-5.0,<0.1%,77th,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Vanderbilt,Vanderbilt,South,5,round_of_64,False,,14.0,Vanderbilt Commodores,SEC,26-8,18.2,1,11.1,7.1,26.8-8.2,11.0-7.0,<0.1%,55th,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+North Carolina,North Carolina,South,6,round_of_64,False,,30.0,North Carolina Tar Heels,ACC,24-8,14.5,--,7.7,6.8,24.6-8.4,12.0-6.0,<0.1%,43rd,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Saint Mary's,Saint Mary's,South,7,round_of_64,False,,27.0,Saint Mary's Gaels,WCC,27-5,14.8,1,6.0,8.8,27.5-5.5,16.0-2.0,>99.9%,28th,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Clemson,Clemson,South,8,round_of_64,False,,29.0,Clemson Tigers,ACC,24-10,14.6,2,5.9,8.7,24.5-10.5,12.0-6.0,<0.1%,26th,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Iowa,Iowa,South,9,round_of_64,False,,31.0,Iowa Hawkeyes,Big Ten,,,,,,,,,,False,top50_rank_only_name_visible,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Texas A&M,Texas A&M,South,10,round_of_64,False,,32.0,Texas A&M Aggies,SEC,,,,,,,,,,False,top50_rank_only_name_visible,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+VCU,VCU,South,11,round_of_64,False,,46.0,VCU Rams,A-10,,,,,,,,,,False,top50_rank_only_name_visible,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+McNeese St.,McNeese,South,12,round_of_64,False,,,,,,,,,,,,,,,not_visible_in_top50_capture,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Troy,Troy,South,13,round_of_64,False,,,,,,,,,,,,,,,not_visible_in_top50_capture,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Penn,Penn,South,14,round_of_64,False,,,,,,,,,,,,,,,not_visible_in_top50_capture,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Idaho,Idaho,South,15,round_of_64,False,,,,,,,,,,,,,,,not_visible_in_top50_capture,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Lehigh,Lehigh,South,16,first_four,True,FF_S_16,,,,,,,,,,,,,,not_visible_in_top50_capture,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Prairie View A&M,Prairie View A&M,South,16,first_four,True,FF_S_16,,,,,,,,,,,,,,not_visible_in_top50_capture,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Michigan,Michigan,Midwest,1,round_of_64,False,,2.0,Michigan Wolverines,Big Ten,31-3,24.1,--,11.7,12.4,31.0-3.0,19.0-1.0,>99.9%,-,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Iowa St.,Iowa St.,Midwest,2,round_of_64,False,,6.0,Iowa State Cyclones,Big 12,27-7,21.5,1,10.1,11.4,28.0-7.0,12.0-6.0,<0.1%,100th,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Virginia,Virginia,Midwest,3,round_of_64,False,,20.0,Virginia Cavaliers,ACC,29-5,16.7,3,8.5,8.2,29.9-5.1,15.0-3.0,<0.1%,80th,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Alabama,Alabama,Midwest,4,round_of_64,False,,15.0,Alabama Crimson Tide,SEC,23-9,17.9,1,12.3,5.5,23.9-9.1,13.0-5.0,<0.1%,71st,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Texas Tech,Texas Tech,Midwest,5,round_of_64,False,,21.0,Texas Tech Red Raiders,Big 12,22-10,16.6,3,10.0,6.6,22.8-10.2,12.0-6.0,<0.1%,62nd,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Tennessee,Tennessee,Midwest,6,round_of_64,False,,12.0,Tennessee Volunteers,SEC,22-11,18.9,--,8.7,10.2,22.0-11.0,11.0-7.0,<0.1%,-,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Kentucky,Kentucky,Midwest,7,round_of_64,False,,23.0,Kentucky Wildcats,SEC,21-13,16.5,2,8.9,7.6,21.7-13.3,10.0-8.0,<0.1%,47th,True,top30_metrics_pulled,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Georgia,Georgia,Midwest,8,round_of_64,False,,33.0,Georgia Bulldogs,SEC,,,,,,,,,,False,top50_rank_only_name_visible,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Saint Louis,Saint Louis,Midwest,9,round_of_64,False,,35.0,Saint Louis Billikens,A-10,,,,,,,,,,False,top50_rank_only_name_visible,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Santa Clara,Santa Clara,Midwest,10,round_of_64,False,,49.0,Santa Clara Broncos,WCC,,,,,,,,,,False,top50_rank_only_name_visible,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+SMU,SMU,Midwest,11,first_four,True,FF_MW_11,42.0,SMU Mustangs,ACC,,,,,,,,,,False,top50_rank_only_name_visible,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Miami OH,Miami (OH),Midwest,11,first_four,True,FF_MW_11,,,,,,,,,,,,,,not_visible_in_top50_capture,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Akron,Akron,Midwest,12,round_of_64,False,,,,,,,,,,,,,,,not_visible_in_top50_capture,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Hofstra,Hofstra,Midwest,13,round_of_64,False,,,,,,,,,,,,,,,not_visible_in_top50_capture,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Wright St.,Wright St.,Midwest,14,round_of_64,False,,,,,,,,,,,,,,,not_visible_in_top50_capture,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Tennessee St.,Tennessee St.,Midwest,15,round_of_64,False,,,,,,,,,,,,,,,not_visible_in_top50_capture,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+Howard,Howard,Midwest,16,first_four,True,FF_MW_16,,,,,,,,,,,,,,not_visible_in_top50_capture,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi
+UMBC,UMBC,Midwest,16,first_four,True,FF_MW_16,,,,,,,,,,,,,,not_visible_in_top50_capture,ESPN BPI page,https://www.espn.com/mens-college-basketball/bpi

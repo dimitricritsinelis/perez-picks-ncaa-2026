@@ -1,0 +1,256 @@
+file_name,column_name,dtype,description
+draftkings_futures_partial_2026.csv,canonical_team,object,Canonical join key used across files.
+draftkings_futures_partial_2026.csv,coverage_status,object,Row-level coverage note explaining whether exact values were captured.
+draftkings_futures_partial_2026.csv,dk_elite_eight_odds,object,DraftKings Elite Eight odds from the ESPN futures article.
+draftkings_futures_partial_2026.csv,dk_make_final_four_odds,object,DraftKings Final Four odds from the ESPN futures article.
+draftkings_futures_partial_2026.csv,dk_next_game_odds,object,DraftKings next-game odds from the ESPN futures article.
+draftkings_futures_partial_2026.csv,dk_reach_finals_odds,object,DraftKings reach-finals odds from the ESPN futures article.
+draftkings_futures_partial_2026.csv,dk_sweet_sixteen_odds,object,DraftKings Sweet 16 odds from the ESPN futures article.
+draftkings_futures_partial_2026.csv,dk_title_odds,object,DraftKings title odds from the ESPN futures article.
+draftkings_futures_partial_2026.csv,dk_win_region_odds,object,"DraftKings region-win odds, set equal to Final Four odds because the events are equivalent."
+draftkings_futures_partial_2026.csv,entry_stage,object,Opening stage for the team: round_of_64 or first_four.
+draftkings_futures_partial_2026.csv,exact_odds_captured,bool,True when exact futures odds were captured for the row.
+draftkings_futures_partial_2026.csv,is_play_in_team,bool,True if the team opened in the First Four.
+draftkings_futures_partial_2026.csv,play_in_game_id,object,Identifier for the associated First Four game when applicable.
+draftkings_futures_partial_2026.csv,region,category,Tournament region.
+draftkings_futures_partial_2026.csv,row_visible_in_accessible_lines,bool,True when the team row was visible in the accessible ESPN/DraftKings article lines.
+draftkings_futures_partial_2026.csv,seed,int64,Tournament seed number.
+draftkings_futures_partial_2026.csv,source_name,object,Human-readable source label.
+draftkings_futures_partial_2026.csv,source_record,object,Record shown in the futures source when captured.
+draftkings_futures_partial_2026.csv,source_url,object,Primary source URL used for the file or row.
+draftkings_futures_partial_2026.csv,team_name_ncaa,object,Team name as shown in the NCAA bracket source.
+espn_bpi_top50_partial_2026.csv,bpi_rank,int64,ESPN BPI rank.
+espn_bpi_top50_partial_2026.csv,canonical_team,object,Canonical join key used across files.
+espn_bpi_top50_partial_2026.csv,conf_wl,object,ESPN BPI projected conference record.
+espn_bpi_top50_partial_2026.csv,def,float64,ESPN BPI DEF field.
+espn_bpi_top50_partial_2026.csv,espn_bpi,float64,ESPN BPI value.
+espn_bpi_top50_partial_2026.csv,espn_bpi_conf,object,Conference name on the ESPN BPI page.
+espn_bpi_top50_partial_2026.csv,espn_bpi_team,object,Team display name on the ESPN BPI page.
+espn_bpi_top50_partial_2026.csv,metrics_available,bool,True when exact BPI metrics were captured in this run.
+espn_bpi_top50_partial_2026.csv,off,float64,ESPN BPI OFF field.
+espn_bpi_top50_partial_2026.csv,ovr_wl,object,ESPN BPI projected overall record.
+espn_bpi_top50_partial_2026.csv,record,object,Record shown on the ESPN BPI page.
+espn_bpi_top50_partial_2026.csv,rem_sos_rank,object,Remaining strength-of-schedule rank text from ESPN BPI.
+espn_bpi_top50_partial_2026.csv,source_name,object,Human-readable source label.
+espn_bpi_top50_partial_2026.csv,source_url,object,Primary source URL used for the file or row.
+espn_bpi_top50_partial_2026.csv,trend,object,Trend field from the ESPN BPI page.
+espn_bpi_top50_partial_2026.csv,win_conf_pct,object,ESPN BPI conference title odds text.
+espn_bpi_tournament_partial_2026.csv,bpi_rank,float64,ESPN BPI rank.
+espn_bpi_tournament_partial_2026.csv,canonical_team,object,Canonical join key used across files.
+espn_bpi_tournament_partial_2026.csv,conf_wl,object,ESPN BPI projected conference record.
+espn_bpi_tournament_partial_2026.csv,coverage_status,object,Row-level coverage note explaining whether exact values were captured.
+espn_bpi_tournament_partial_2026.csv,def,float64,ESPN BPI DEF field.
+espn_bpi_tournament_partial_2026.csv,entry_stage,object,Opening stage for the team: round_of_64 or first_four.
+espn_bpi_tournament_partial_2026.csv,espn_bpi,float64,ESPN BPI value.
+espn_bpi_tournament_partial_2026.csv,espn_bpi_conf,object,Conference name on the ESPN BPI page.
+espn_bpi_tournament_partial_2026.csv,espn_bpi_team,object,Team display name on the ESPN BPI page.
+espn_bpi_tournament_partial_2026.csv,is_play_in_team,bool,True if the team opened in the First Four.
+espn_bpi_tournament_partial_2026.csv,metrics_available,object,True when exact BPI metrics were captured in this run.
+espn_bpi_tournament_partial_2026.csv,off,float64,ESPN BPI OFF field.
+espn_bpi_tournament_partial_2026.csv,ovr_wl,object,ESPN BPI projected overall record.
+espn_bpi_tournament_partial_2026.csv,play_in_game_id,object,Identifier for the associated First Four game when applicable.
+espn_bpi_tournament_partial_2026.csv,record,object,Record shown on the ESPN BPI page.
+espn_bpi_tournament_partial_2026.csv,region,category,Tournament region.
+espn_bpi_tournament_partial_2026.csv,rem_sos_rank,object,Remaining strength-of-schedule rank text from ESPN BPI.
+espn_bpi_tournament_partial_2026.csv,seed,int64,Tournament seed number.
+espn_bpi_tournament_partial_2026.csv,source_name,object,Human-readable source label.
+espn_bpi_tournament_partial_2026.csv,source_url,object,Primary source URL used for the file or row.
+espn_bpi_tournament_partial_2026.csv,team_name_ncaa,object,Team name as shown in the NCAA bracket source.
+espn_bpi_tournament_partial_2026.csv,trend,object,Trend field from the ESPN BPI page.
+espn_bpi_tournament_partial_2026.csv,win_conf_pct,object,ESPN BPI conference title odds text.
+file_manifest_2026.csv,description,object,
+file_manifest_2026.csv,file_name,object,
+file_manifest_2026.csv,file_type,object,
+file_manifest_2026.csv,row_count,float64,
+file_manifest_2026.csv,size_bytes,int64,
+first_four_2026.csv,destination_seed,int64,Seed slot associated with the First Four winner.
+first_four_2026.csv,first_four_game_id,object,First Four game identifier.
+first_four_2026.csv,game_date_2026,object,Game date in 2026 when known from the source snapshot.
+first_four_2026.csv,region_advancing_to,object,Region the First Four winner advanced into.
+first_four_2026.csv,score_team1,float64,Score for team1 when final at snapshot time.
+first_four_2026.csv,score_team2,float64,Score for team2 when final at snapshot time.
+first_four_2026.csv,source_name,object,Human-readable source label.
+first_four_2026.csv,source_url,object,Primary source URL used for the file or row.
+first_four_2026.csv,status,object,Game or player status text.
+first_four_2026.csv,team1_canonical,object,Canonical join key for team1.
+first_four_2026.csv,team1_ncaa,object,Team1 name as shown in the NCAA bracket source.
+first_four_2026.csv,team2_canonical,object,Canonical join key for team2.
+first_four_2026.csv,team2_ncaa,object,Team2 name as shown in the NCAA bracket or odds source.
+first_four_2026.csv,winner_advances_to_canonical,object,Round-of-64 opponent for the First Four winner using the canonical join key.
+first_four_2026.csv,winner_advances_to_ncaa,object,Round-of-64 opponent for the First Four winner in NCAA display form.
+first_four_2026.csv,winner_canonical,object,Winner canonical join key when known.
+first_four_2026.csv,winner_ncaa,object,Winner name in NCAA display form when known.
+injury_news_tournament_snapshot_partial_2026.csv,availability_note,object,Free-text availability note from captured reporting.
+injury_news_tournament_snapshot_partial_2026.csv,canonical_team,object,Canonical join key used across files.
+injury_news_tournament_snapshot_partial_2026.csv,coverage_scope,object,Scope of the injury file or row.
+injury_news_tournament_snapshot_partial_2026.csv,injury_detail,object,Free-text injury description from captured reporting.
+injury_news_tournament_snapshot_partial_2026.csv,player,object,Player name in the injury snapshot.
+injury_news_tournament_snapshot_partial_2026.csv,source_domain,object,Domain or source family for the injury note.
+injury_news_tournament_snapshot_partial_2026.csv,source_name,object,Human-readable source label.
+injury_news_tournament_snapshot_partial_2026.csv,source_url,object,Primary source URL used for the file or row.
+injury_news_tournament_snapshot_partial_2026.csv,status,object,Game or player status text.
+kenpom_tournament_placeholder_2026.csv,canonical_team,object,Canonical join key used across files.
+kenpom_tournament_placeholder_2026.csv,entry_stage,object,Opening stage for the team: round_of_64 or first_four.
+kenpom_tournament_placeholder_2026.csv,is_play_in_team,bool,True if the team opened in the First Four.
+kenpom_tournament_placeholder_2026.csv,kenpom_adj_def_eff,float64,KenPom adjusted defensive efficiency placeholder column.
+kenpom_tournament_placeholder_2026.csv,kenpom_adj_off_eff,float64,KenPom adjusted offensive efficiency placeholder column.
+kenpom_tournament_placeholder_2026.csv,kenpom_adj_tempo,float64,KenPom adjusted tempo placeholder column.
+kenpom_tournament_placeholder_2026.csv,kenpom_team,object,Expected or matching team name for a future KenPom pull.
+kenpom_tournament_placeholder_2026.csv,note,object,"Free-text note about file, row, or pull limitations."
+kenpom_tournament_placeholder_2026.csv,play_in_game_id,object,Identifier for the associated First Four game when applicable.
+kenpom_tournament_placeholder_2026.csv,pull_status,object,Pull status for the KenPom placeholder row.
+kenpom_tournament_placeholder_2026.csv,region,category,Tournament region.
+kenpom_tournament_placeholder_2026.csv,seed,int64,Tournament seed number.
+kenpom_tournament_placeholder_2026.csv,source_name,object,Human-readable source label.
+kenpom_tournament_placeholder_2026.csv,source_url,object,Primary source URL used for the file or row.
+kenpom_tournament_placeholder_2026.csv,team_name_ncaa,object,Team name as shown in the NCAA bracket source.
+ratings_consensus_partial_2026.csv,bpi_rank,float64,ESPN BPI rank.
+ratings_consensus_partial_2026.csv,canonical_team,object,Canonical join key used across files.
+ratings_consensus_partial_2026.csv,entry_stage,object,Opening stage for the team: round_of_64 or first_four.
+ratings_consensus_partial_2026.csv,espn_bpi,float64,ESPN BPI value.
+ratings_consensus_partial_2026.csv,espn_bpi_conf,object,Conference name on the ESPN BPI page.
+ratings_consensus_partial_2026.csv,espn_bpi_coverage_status,object,Row-level ESPN BPI coverage note in the consensus file.
+ratings_consensus_partial_2026.csv,espn_bpi_def,float64,ESPN BPI DEF field in the consensus file.
+ratings_consensus_partial_2026.csv,espn_bpi_off,float64,ESPN BPI OFF field in the consensus file.
+ratings_consensus_partial_2026.csv,espn_bpi_record,object,Record from the ESPN BPI page in the consensus file.
+ratings_consensus_partial_2026.csv,espn_bpi_team,object,Team display name on the ESPN BPI page.
+ratings_consensus_partial_2026.csv,is_play_in_team,bool,True if the team opened in the First Four.
+ratings_consensus_partial_2026.csv,play_in_game_id,object,Identifier for the associated First Four game when applicable.
+ratings_consensus_partial_2026.csv,region,category,Tournament region.
+ratings_consensus_partial_2026.csv,seed,int64,Tournament seed number.
+ratings_consensus_partial_2026.csv,team_name_ncaa,object,Team name as shown in the NCAA bracket source.
+ratings_consensus_partial_2026.csv,torvik_adjde,float64,Torvik adjusted defensive efficiency.
+ratings_consensus_partial_2026.csv,torvik_adjoe,float64,Torvik adjusted offensive efficiency.
+ratings_consensus_partial_2026.csv,torvik_adjt,float64,Torvik adjusted tempo.
+ratings_consensus_partial_2026.csv,torvik_barthag,float64,Torvik Barthalag rating.
+ratings_consensus_partial_2026.csv,torvik_conf,object,Conference code from the Torvik file.
+ratings_consensus_partial_2026.csv,torvik_coverage_status,object,
+ratings_consensus_partial_2026.csv,torvik_rank,int64,Bart Torvik overall rank in the raw CSV snapshot.
+ratings_consensus_partial_2026.csv,torvik_record,object,Record from the Torvik file snapshot.
+ratings_consensus_partial_2026.csv,trend,object,Trend field from the ESPN BPI page.
+round1_lines_snapshot_partial_2026.csv,favorite_moneyline,object,Moneyline for the favorite when captured.
+round1_lines_snapshot_partial_2026.csv,favorite_spread,object,Spread for the favorite when captured.
+round1_lines_snapshot_partial_2026.csv,favorite_team_canonical,object,Canonical team key for the betting favorite when captured.
+round1_lines_snapshot_partial_2026.csv,game_id,object,Game identifier used in this bundle.
+round1_lines_snapshot_partial_2026.csv,region,category,Tournament region.
+round1_lines_snapshot_partial_2026.csv,round,object,Tournament round.
+round1_lines_snapshot_partial_2026.csv,source_line_status,object,Coverage note for a game line row.
+round1_lines_snapshot_partial_2026.csv,source_name,object,Human-readable source label.
+round1_lines_snapshot_partial_2026.csv,source_url,object,Primary source URL used for the file or row.
+round1_lines_snapshot_partial_2026.csv,team1_canonical,object,Canonical join key for team1.
+round1_lines_snapshot_partial_2026.csv,team1_ncaa,object,Team1 name as shown in the NCAA bracket source.
+round1_lines_snapshot_partial_2026.csv,team1_seed,int64,Seed of team1 in the matchup row.
+round1_lines_snapshot_partial_2026.csv,team2_canonical,object,Canonical join key for team2.
+round1_lines_snapshot_partial_2026.csv,team2_ncaa,object,Team2 name as shown in the NCAA bracket or odds source.
+round1_lines_snapshot_partial_2026.csv,team2_seed,int64,Seed of team2 in the matchup row.
+round1_lines_snapshot_partial_2026.csv,total,object,Game total when captured.
+round1_lines_snapshot_partial_2026.csv,underdog_moneyline,object,Moneyline for the underdog when captured.
+round_of_64_matchups_current_2026.csv,game_id,object,Game identifier used in this bundle.
+round_of_64_matchups_current_2026.csv,matchup_status,object,"Whether the Round of 64 matchup was set, pending a First Four result, or already resolved from a First Four game."
+round_of_64_matchups_current_2026.csv,play_in_dependency,object,
+round_of_64_matchups_current_2026.csv,region,category,Tournament region.
+round_of_64_matchups_current_2026.csv,round,object,Tournament round.
+round_of_64_matchups_current_2026.csv,source_name,object,Human-readable source label.
+round_of_64_matchups_current_2026.csv,source_url,object,Primary source URL used for the file or row.
+round_of_64_matchups_current_2026.csv,team1_canonical,object,Canonical join key for team1.
+round_of_64_matchups_current_2026.csv,team1_ncaa,object,Team1 name as shown in the NCAA bracket source.
+round_of_64_matchups_current_2026.csv,team1_seed,int64,Seed of team1 in the matchup row.
+round_of_64_matchups_current_2026.csv,team2_canonical,object,Canonical join key for team2.
+round_of_64_matchups_current_2026.csv,team2_ncaa,object,Team2 name as shown in the NCAA bracket or odds source.
+round_of_64_matchups_current_2026.csv,team2_seed,int64,Seed of team2 in the matchup row.
+source_pull_status_2026.csv,exact_values_captured,int64,Count of rows with exact values captured in this run.
+source_pull_status_2026.csv,notes,object,
+source_pull_status_2026.csv,priority_tier,object,Priority tier for the source pull.
+source_pull_status_2026.csv,rows_expected,float64,Expected count for the source or dataset.
+source_pull_status_2026.csv,rows_pulled_or_structured,int64,Actual count pulled or scaffolded in this run.
+source_pull_status_2026.csv,season_scope,object,Season/tournament scope for the source row.
+source_pull_status_2026.csv,source_name,object,Human-readable source label.
+source_pull_status_2026.csv,status,object,Game or player status text.
+source_pull_status_2026.csv,target_dataset,object,File(s) primarily produced from the source.
+source_pull_status_2026.csv,target_url,object,URL targeted for the source pull.
+team_name_crosswalk_2026.csv,canonical_team,object,Canonical join key used across files.
+team_name_crosswalk_2026.csv,espn_bpi_name,object,Name as shown on the ESPN BPI page when available.
+team_name_crosswalk_2026.csv,name_notes,object,Notes about common name mismatches across sources.
+team_name_crosswalk_2026.csv,ncaa_bracket_name,object,Name as shown on the NCAA bracket.
+team_name_crosswalk_2026.csv,team_slug,object,Slugified join key derived from canonical_team.
+team_name_crosswalk_2026.csv,torvik_name,object,Name as shown in the Torvik file.
+torvik_team_ratings_all_d1_2026_raw.csv,Con Adj DE,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,Con Adj OE,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,Con Rec.,object,
+torvik_team_ratings_all_d1_2026_raw.csv,ConDE,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,ConOE,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,ConPA,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,ConPF,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,ConPoss,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,ConSOSRemain,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,Conf Win%,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,FUN,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,Fun Rk,int64,
+torvik_team_ratings_all_d1_2026_raw.csv,Opp DE,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,Opp OE,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,Opp Proj DE,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,Opp Proj. OE,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,Pro Con L,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,Pro Con W,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,Proj. Con SOS,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,Proj. L,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,Proj. Noncon SOS,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,Proj. SOS,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,Qual Barthag,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,Qual D,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,Qual Games,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,Qual O,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,WAB,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,WAB Rk,int64,
+torvik_team_ratings_all_d1_2026_raw.csv,adjde,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,adjoe,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,adjt,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,barthag,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,conf,object,
+torvik_team_ratings_all_d1_2026_raw.csv,consos,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,de Rank,int64,
+torvik_team_ratings_all_d1_2026_raw.csv,elite SOS,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,elite noncon SOS,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,ncsos,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,oe Rank,int64,
+torvik_team_ratings_all_d1_2026_raw.csv,proj. W,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,rank,int64,
+torvik_team_ratings_all_d1_2026_raw.csv,rank.1,int64,
+torvik_team_ratings_all_d1_2026_raw.csv,record,object,Record shown on the ESPN BPI page.
+torvik_team_ratings_all_d1_2026_raw.csv,sos,float64,
+torvik_team_ratings_all_d1_2026_raw.csv,team,object,
+torvik_team_ratings_tournament_2026.csv,canonical_team,object,Canonical join key used across files.
+torvik_team_ratings_tournament_2026.csv,coverage_status,object,Row-level coverage note explaining whether exact values were captured.
+torvik_team_ratings_tournament_2026.csv,entry_stage,object,Opening stage for the team: round_of_64 or first_four.
+torvik_team_ratings_tournament_2026.csv,is_play_in_team,bool,True if the team opened in the First Four.
+torvik_team_ratings_tournament_2026.csv,play_in_game_id,object,Identifier for the associated First Four game when applicable.
+torvik_team_ratings_tournament_2026.csv,region,category,Tournament region.
+torvik_team_ratings_tournament_2026.csv,seed,int64,Tournament seed number.
+torvik_team_ratings_tournament_2026.csv,source_name,object,Human-readable source label.
+torvik_team_ratings_tournament_2026.csv,source_url,object,Primary source URL used for the file or row.
+torvik_team_ratings_tournament_2026.csv,team_name_ncaa,object,Team name as shown in the NCAA bracket source.
+torvik_team_ratings_tournament_2026.csv,torvik_adjde,float64,Torvik adjusted defensive efficiency.
+torvik_team_ratings_tournament_2026.csv,torvik_adjoe,float64,Torvik adjusted offensive efficiency.
+torvik_team_ratings_tournament_2026.csv,torvik_adjt,float64,Torvik adjusted tempo.
+torvik_team_ratings_tournament_2026.csv,torvik_barthag,float64,Torvik Barthalag rating.
+torvik_team_ratings_tournament_2026.csv,torvik_conf,object,Conference code from the Torvik file.
+torvik_team_ratings_tournament_2026.csv,torvik_ncsos,float64,Torvik non-conference schedule strength.
+torvik_team_ratings_tournament_2026.csv,torvik_rank,int64,Bart Torvik overall rank in the raw CSV snapshot.
+torvik_team_ratings_tournament_2026.csv,torvik_record,object,Record from the Torvik file snapshot.
+torvik_team_ratings_tournament_2026.csv,torvik_sos,float64,Torvik overall schedule strength.
+torvik_team_ratings_tournament_2026.csv,torvik_team,object,Team name used in the Torvik file.
+torvik_team_ratings_tournament_2026.csv,torvik_wab,float64,Torvik Wins Above Bubble value.
+torvik_team_ratings_tournament_2026.csv,torvik_wab_rank,int64,Torvik WAB rank.
+tournament_field_2026.csv,canonical_team,object,Canonical join key used across files.
+tournament_field_2026.csv,entry_stage,object,Opening stage for the team: round_of_64 or first_four.
+tournament_field_2026.csv,is_play_in_team,bool,True if the team opened in the First Four.
+tournament_field_2026.csv,opening_opponent_canonical,object,Canonicalized opening opponent join key.
+tournament_field_2026.csv,opening_opponent_ncaa,object,Opening opponent as shown in the NCAA bracket source.
+tournament_field_2026.csv,opening_opponent_pending,bool,True when the opening opponent was a play-in winner placeholder at snapshot time.
+tournament_field_2026.csv,play_in_game_id,object,Identifier for the associated First Four game when applicable.
+tournament_field_2026.csv,region,category,Tournament region.
+tournament_field_2026.csv,seed,int64,Tournament seed number.
+tournament_field_2026.csv,source_name,object,Human-readable source label.
+tournament_field_2026.csv,source_url,object,Primary source URL used for the file or row.
+tournament_field_2026.csv,team_name_ncaa,object,Team name as shown in the NCAA bracket source.
+tournament_field_2026.csv,team_slug,object,Slugified join key derived from canonical_team.
